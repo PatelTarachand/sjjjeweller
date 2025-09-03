@@ -210,37 +210,7 @@
     transform: translateY(-2px);
 }
 
-/* Contact Cards */
-.contact-card {
-    background: var(--light-beige);
-    padding: 2rem;
-    border-radius: 10px;
-    margin-bottom: 1rem;
-    border-left: 4px solid var(--luxury-gold);
-    transition: all 0.3s ease;
-}
 
-.contact-card:hover {
-    transform: translateX(5px);
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-}
-
-.contact-card h5 {
-    color: var(--primary-black);
-    margin-bottom: 1rem;
-    font-weight: 600;
-}
-
-.contact-card p {
-    margin-bottom: 0.5rem;
-    color: #666;
-}
-
-.contact-card i {
-    color: var(--luxury-gold);
-    margin-right: 0.5rem;
-    width: 20px;
-}
 
 /* Store Gallery */
 .store-gallery {
