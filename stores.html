@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Stores - Shah Jethalal Jadavji Jewellers | Find Nearest Store</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/stores.css">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top luxury-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="ssjlogo.png" alt="SSJ Jewellers" class="logo">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="collections.html">Collections</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="stores.html">Stores</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link whatsapp-btn" href="https://wa.me/919876543210" target="_blank">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="page-title" data-aos="fade-up">Our Showrooms</h1>
+                    <p class="page-subtitle" data-aos="fade-up" data-aos-delay="200">
+                        Visit Us at 10+ Convenient Locations
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Store Locations -->
+    <section class="stores-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title" data-aos="fade-up">Find Your Nearest Store</h2>
+                    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">
+                        Experience luxury jewelry shopping at our premium showrooms
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Raipur Store -->
+                <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="store-card">
+                        <div class="store-header">
+                            <h3>Raipur - Main Store</h3>
+                            <span class="store-badge">Flagship Store</span>
+                        </div>
+                        <div class="store-content">
+                            <div class="store-info">
+                                <p><i class="fas fa-map-marker-alt"></i> Civil Lines, Raipur, Chhattisgarh 492001</p>
+                                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                                <p><i class="fas fa-clock"></i> Mon-Sun: 10:00 AM - 8:00 PM</p>
+                                <p><i class="fas fa-envelope"></i> raipur@ssjjewellers.com</p>
+                            </div>
+                            <div class="store-actions">
+                                <a href="https://wa.me/919876543210?text=I want to visit Raipur store" class="btn btn-luxury">
+                                    <i class="fab fa-whatsapp"></i> WhatsApp
+                                </a>
+                                <button class="btn btn-outline-luxury" onclick="showMap('raipur')">
+                                    <i class="fas fa-map"></i> View Map
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mumbai Store -->
+                <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="store-card">
+                        <div class="store-header">
+                            <h3>Mumbai Store</h3>
+                            <span class="store-badge">Premium Location</span>
+                        </div>
+                        <div class="store-content">
+                            <div class="store-info">
+                                <p><i class="fas fa-map-marker-alt"></i> Zaveri Bazaar, Mumbai, Maharashtra 400002</p>
+                                <p><i class="fas fa-phone"></i> +91 98765 43211</p>
+                                <p><i class="fas fa-clock"></i> Mon-Sun: 10:00 AM - 8:00 PM</p>
+                                <p><i class="fas fa-envelope"></i> mumbai@ssjjewellers.com</p>
+                            </div>
+                            <div class="store-actions">
+                                <a href="https://wa.me/919876543211?text=I want to visit Mumbai store" class="btn btn-luxury">
+                                    <i class="fab fa-whatsapp"></i> WhatsApp
+                                </a>
+                                <button class="btn btn-outline-luxury" onclick="showMap('mumbai')">
+                                    <i class="fas fa-map"></i> View Map
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bilaspur Store -->
+                <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="store-card">
+                        <div class="store-header">
+                            <h3>Bilaspur Store</h3>
+                        </div>
+                        <div class="store-content">
+                            <div class="store-info">
+                                <p><i class="fas fa-map-marker-alt"></i> Sadar Bazaar, Bilaspur, Chhattisgarh 495001</p>
+                                <p><i class="fas fa-phone"></i> +91 98765 43212</p>
+                                <p><i class="fas fa-clock"></i> Mon-Sun: 10:00 AM - 8:00 PM</p>
+                                <p><i class="fas fa-envelope"></i> bilaspur@ssjjewellers.com</p>
+                            </div>
+                            <div class="store-actions">
+                                <a href="https://wa.me/919876543212?text=I want to visit Bilaspur store" class="btn btn-luxury">
+                                    <i class="fab fa-whatsapp"></i> WhatsApp
+                                </a>
+                                <button class="btn btn-outline-luxury" onclick="showMap('bilaspur')">
+                                    <i class="fas fa-map"></i> View Map
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Durg Store -->
+                <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="store-card">
+                        <div class="store-header">
+                            <h3>Durg Store</h3>
+                        </div>
+                        <div class="store-content">
+                            <div class="store-info">
+                                <p><i class="fas fa-map-marker-alt"></i> Purani Basti, Durg, Chhattisgarh 491001</p>
+                                <p><i class="fas fa-phone"></i> +91 98765 43213</p>
+                                <p><i class="fas fa-clock"></i> Mon-Sun: 10:00 AM - 8:00 PM</p>
+                                <p><i class="fas fa-envelope"></i> durg@ssjjewellers.com</p>
+                            </div>
+                            <div class="store-actions">
+                                <a href="https://wa.me/919876543213?text=I want to visit Durg store" class="btn btn-luxury">
+                                    <i class="fab fa-whatsapp"></i> WhatsApp
+                                </a>
+                                <button class="btn btn-outline-luxury" onclick="showMap('durg')">
+                                    <i class="fas fa-map"></i> View Map
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Korba Store -->
+                <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                    <div class="store-card">
+                        <div class="store-header">
+                            <h3>Korba Store</h3>
+                        </div>
+                        <div class="store-content">
+                            <div class="store-info">
+                                <p><i class="fas fa-map-marker-alt"></i> Transport Nagar, Korba, Chhattisgarh 495677</p>
+                                <p><i class="fas fa-phone"></i> +91 98765 43214</p>
+                                <p><i class="fas fa-clock"></i> Mon-Sun: 10:00 AM - 8:00 PM</p>
+                                <p><i class="fas fa-envelope"></i> korba@ssjjewellers.com</p>
+                            </div>
+                            <div class="store-actions">
+                                <a href="https://wa.me/919876543214?text=I want to visit Korba store" class="btn btn-luxury">
+                                    <i class="fab fa-whatsapp"></i> WhatsApp
+                                </a>
+                                <button class="btn btn-outline-luxury" onclick="showMap('korba')">
+                                    <i class="fas fa-map"></i> View Map
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bhilai Store -->
+                <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                    <div class="store-card">
+                        <div class="store-header">
+                            <h3>Bhilai Store</h3>
+                        </div>
+                        <div class="store-content">
+                            <div class="store-info">
+                                <p><i class="fas fa-map-marker-alt"></i> Supela, Bhilai, Chhattisgarh 490023</p>
+                                <p><i class="fas fa-phone"></i> +91 98765 43215</p>
+                                <p><i class="fas fa-clock"></i> Mon-Sun: 10:00 AM - 8:00 PM</p>
+                                <p><i class="fas fa-envelope"></i> bhilai@ssjjewellers.com</p>
+                            </div>
+                            <div class="store-actions">
+                                <a href="https://wa.me/919876543215?text=I want to visit Bhilai store" class="btn btn-luxury">
+                                    <i class="fab fa-whatsapp"></i> WhatsApp
+                                </a>
+                                <button class="btn btn-outline-luxury" onclick="showMap('bhilai')">
+                                    <i class="fas fa-map"></i> View Map
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-4">
+                    <h2 class="section-title" data-aos="fade-up">Store Locations Map</h2>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-12" data-aos="fade-up">
+                    <div class="map-container" id="mapContainer">
+                        <iframe 
+                            id="storeMap"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3718.4267!2d81.6296!3d21.2514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDE1JzA1LjAiTiA4McKwMzUnNDYuNiJF!5e0!3m2!1sen!2sin!4v1234567890"
+                            width="100%" 
+                            height="500" 
+                            style="border:0; border-radius: 15px;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Store Features -->
+    <section class="store-features py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title" data-aos="fade-up">What Makes Our Stores Special</h2>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h4>Premium Collection</h4>
+                        <p>Exclusive jewelry pieces available at all locations</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h4>Expert Consultation</h4>
+                        <p>Professional jewelry consultants at your service</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>Certified Quality</h4>
+                        <p>All jewelry comes with proper certification</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h4>Repair Services</h4>
+                        <p>Professional jewelry repair and maintenance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="luxury-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="footer-section">
+                        <img src="ssjlogo.png" alt="SSJ Jewellers" class="footer-logo mb-3">
+                        <p>Crafting timeless elegance since 1930. Your trusted partner for life's precious moments.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="footer-section">
+                        <h5>Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="collections.html">Collections</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="stores.html">Stores</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-section">
+                        <h5>Store Locations</h5>
+                        <ul class="footer-links">
+                            <li><a href="#raipur">Raipur</a></li>
+                            <li><a href="#mumbai">Mumbai</a></li>
+                            <li><a href="#bilaspur">Bilaspur</a></li>
+                            <li><a href="#durg">Durg</a></li>
+                            <li><a href="#korba">Korba</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-section">
+                        <h5>Contact Info</h5>
+                        <div class="contact-info">
+                            <p><i class="fas fa-map-marker-alt"></i> Raipur, Chhattisgarh</p>
+                            <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                            <p><i class="fas fa-envelope"></i> info@ssjjewellers.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hello! I'd like to know about your store locations." 
+       class="floating-whatsapp" 
+       target="_blank" 
+       title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+    <script src="js/stores.js"></script>
+</body>
+</html>

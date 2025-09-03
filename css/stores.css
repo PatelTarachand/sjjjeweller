@@ -1,0 +1,455 @@
+/* ===== STORES PAGE SPECIFIC STYLES ===== */
+
+/* Page Header */
+.page-header {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    color: var(--primary-white);
+    text-align: center;
+}
+
+.page-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.page-subtitle {
+    font-size: 1.3rem;
+    opacity: 0.9;
+    margin-bottom: 0;
+}
+
+/* Stores Section */
+.stores-section {
+    background: var(--light-beige);
+    padding: 100px 0;
+}
+
+.store-card {
+    background: var(--primary-white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    height: 100%;
+    border-top: 4px solid var(--luxury-gold);
+}
+
+.store-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.store-header {
+    background: linear-gradient(135deg, var(--luxury-gold), #D4AF37);
+    color: var(--primary-black);
+    padding: 1.5rem;
+    position: relative;
+}
+
+.store-header h3 {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.store-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: var(--primary-black);
+    color: var(--luxury-gold);
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.store-content {
+    padding: 2rem;
+}
+
+.store-info {
+    margin-bottom: 2rem;
+}
+
+.store-info p {
+    margin-bottom: 0.8rem;
+    color: #666;
+    display: flex;
+    align-items: center;
+    line-height: 1.6;
+}
+
+.store-info i {
+    color: var(--luxury-gold);
+    margin-right: 0.8rem;
+    width: 20px;
+    text-align: center;
+}
+
+.store-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.store-actions .btn {
+    flex: 1;
+    min-width: 120px;
+}
+
+/* Map Section */
+.map-section {
+    background: var(--primary-white);
+    padding: 80px 0;
+}
+
+.map-container {
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.map-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 30px 50px rgba(0,0,0,0.15);
+}
+
+/* Store Features */
+.store-features {
+    background: var(--light-beige);
+    padding: 100px 0;
+}
+
+.feature-card {
+    background: var(--primary-white);
+    padding: 3rem 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    height: 100%;
+    border: 2px solid transparent;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--luxury-gold);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.feature-icon {
+    width: 80px;
+    height: 80px;
+    background: var(--luxury-gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    font-size: 2rem;
+    color: var(--primary-black);
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover .feature-icon {
+    transform: scale(1.1);
+    background: var(--primary-black);
+    color: var(--luxury-gold);
+}
+
+.feature-card h4 {
+    color: var(--primary-black);
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.feature-card p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Store Locator Styles */
+.store-locator {
+    background: var(--primary-white);
+    padding: 60px 0;
+}
+
+.location-selector {
+    margin-bottom: 2rem;
+}
+
+.location-btn {
+    background: transparent;
+    border: 2px solid var(--luxury-gold);
+    color: var(--luxury-gold);
+    padding: 0.8rem 1.5rem;
+    margin: 0.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.location-btn:hover,
+.location-btn.active {
+    background: var(--luxury-gold);
+    color: var(--primary-black);
+    transform: translateY(-2px);
+}
+
+/* Contact Cards */
+.contact-card {
+    background: var(--light-beige);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    border-left: 4px solid var(--luxury-gold);
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-card h5 {
+    color: var(--primary-black);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.contact-card p {
+    margin-bottom: 0.5rem;
+    color: #666;
+}
+
+.contact-card i {
+    color: var(--luxury-gold);
+    margin-right: 0.5rem;
+    width: 20px;
+}
+
+/* Store Gallery */
+.store-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay i {
+    color: var(--luxury-gold);
+    font-size: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .page-title {
+        font-size: 2.5rem;
+    }
+    
+    .page-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .store-content {
+        padding: 1.5rem;
+    }
+    
+    .store-header {
+        padding: 1rem;
+    }
+    
+    .store-header h3 {
+        font-size: 1.2rem;
+    }
+    
+    .store-badge {
+        position: static;
+        display: inline-block;
+        margin-top: 0.5rem;
+    }
+    
+    .store-actions {
+        flex-direction: column;
+    }
+    
+    .store-actions .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    
+    .feature-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .feature-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+    
+    .map-container iframe {
+        height: 300px;
+    }
+}
+
+@media (max-width: 576px) {
+    .page-header {
+        height: 50vh;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+    }
+    
+    .stores-section,
+    .map-section,
+    .store-features {
+        padding: 60px 0;
+    }
+    
+    .store-content {
+        padding: 1rem;
+    }
+    
+    .store-info p {
+        font-size: 0.9rem;
+    }
+    
+    .location-btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+        margin: 0.25rem;
+    }
+}
+
+/* Animation Enhancements */
+.store-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(198, 166, 100, 0.1), transparent);
+    transition: all 0.5s ease;
+    z-index: 1;
+}
+
+.store-card:hover::before {
+    left: 100%;
+}
+
+/* Map Loading Animation */
+.map-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+    background: var(--light-beige);
+    border-radius: 15px;
+}
+
+.map-loading .spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid rgba(198, 166, 100, 0.3);
+    border-top: 4px solid var(--luxury-gold);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Store Hours Indicator */
+.store-hours {
+    display: inline-flex;
+    align-items: center;
+    margin-left: 0.5rem;
+}
+
+.hours-indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 0.5rem;
+}
+
+.hours-indicator.open {
+    background: #28a745;
+}
+
+.hours-indicator.closed {
+    background: #dc3545;
+}
+
+.hours-text {
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.hours-text.open {
+    color: #28a745;
+}
+
+.hours-text.closed {
+    color: #dc3545;
+}

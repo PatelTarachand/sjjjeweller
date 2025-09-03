@@ -1,0 +1,331 @@
+/* ===== ABOUT PAGE SPECIFIC STYLES ===== */
+
+/* Page Header */
+.page-header {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1544376664-80b17f09d399?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    color: var(--primary-white);
+    text-align: center;
+}
+
+.page-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.page-subtitle {
+    font-size: 1.3rem;
+    opacity: 0.9;
+    margin-bottom: 0;
+}
+
+/* About Introduction */
+.about-intro {
+    background: var(--primary-white);
+    padding: 100px 0;
+}
+
+.about-content .lead {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+.about-content p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.about-image img {
+    transition: all 0.3s ease;
+}
+
+.about-image:hover img {
+    transform: scale(1.05);
+}
+
+/* Timeline Section */
+.timeline-section {
+    background: var(--light-beige);
+    padding: 100px 0;
+}
+
+.timeline {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: var(--luxury-gold);
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 4rem;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+.timeline-year {
+    background: var(--luxury-gold);
+    color: var(--primary-black);
+    padding: 1rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 12px rgba(198, 166, 100, 0.3);
+    min-width: 100px;
+    text-align: center;
+}
+
+.timeline-content {
+    background: var(--primary-white);
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.timeline-content::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 0;
+    height: 0;
+    border: 15px solid transparent;
+}
+
+.timeline-item:nth-child(odd) .timeline-content {
+    margin-right: calc(50% + 2rem);
+}
+
+.timeline-item:nth-child(odd) .timeline-content::before {
+    right: -30px;
+    border-left-color: var(--primary-white);
+    transform: translateY(-50%);
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+    margin-left: calc(50% + 2rem);
+}
+
+.timeline-item:nth-child(even) .timeline-content::before {
+    left: -30px;
+    border-right-color: var(--primary-white);
+    transform: translateY(-50%);
+}
+
+.timeline-text h3 {
+    color: var(--primary-black);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.timeline-text p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.timeline-image {
+    margin-top: 1rem;
+}
+
+.timeline-image img {
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.timeline-image:hover img {
+    transform: scale(1.05);
+}
+
+/* Values Section */
+.values-section {
+    background: var(--primary-white);
+    padding: 100px 0;
+}
+
+.value-card {
+    background: var(--light-beige);
+    padding: 3rem 2rem;
+    border-radius: 15px;
+    text-align: center;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.value-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--luxury-gold);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.value-icon {
+    width: 80px;
+    height: 80px;
+    background: var(--luxury-gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    font-size: 2rem;
+    color: var(--primary-black);
+    transition: all 0.3s ease;
+}
+
+.value-card:hover .value-icon {
+    transform: scale(1.1);
+    background: var(--primary-black);
+    color: var(--luxury-gold);
+}
+
+.value-card h4 {
+    color: var(--primary-black);
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.value-card p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .page-title {
+        font-size: 2.5rem;
+    }
+    
+    .page-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .timeline::before {
+        left: 30px;
+    }
+    
+    .timeline-marker {
+        left: 30px;
+    }
+    
+    .timeline-year {
+        padding: 0.8rem 1rem;
+        font-size: 1rem;
+        min-width: 80px;
+    }
+    
+    .timeline-item:nth-child(odd) .timeline-content,
+    .timeline-item:nth-child(even) .timeline-content {
+        margin-left: 80px;
+        margin-right: 0;
+    }
+    
+    .timeline-item:nth-child(odd) .timeline-content::before,
+    .timeline-item:nth-child(even) .timeline-content::before {
+        left: -30px;
+        right: auto;
+        border-right-color: var(--primary-white);
+        border-left-color: transparent;
+    }
+    
+    .timeline-content {
+        padding: 2rem;
+    }
+    
+    .timeline-text h3 {
+        font-size: 1.3rem;
+    }
+    
+    .about-content {
+        margin-bottom: 2rem;
+    }
+    
+    .value-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .value-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .page-header {
+        height: 50vh;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+    }
+    
+    .timeline-content {
+        padding: 1.5rem;
+    }
+    
+    .timeline-item {
+        margin-bottom: 3rem;
+    }
+    
+    .about-intro,
+    .timeline-section,
+    .values-section {
+        padding: 60px 0;
+    }
+}
+
+/* Animation Enhancements */
+.timeline-item:hover .timeline-content {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.timeline-item:hover .timeline-year {
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+/* Custom Scrollbar for Timeline */
+.timeline-section::-webkit-scrollbar {
+    width: 8px;
+}
+
+.timeline-section::-webkit-scrollbar-track {
+    background: var(--light-beige);
+}
+
+.timeline-section::-webkit-scrollbar-thumb {
+    background: var(--luxury-gold);
+    border-radius: 4px;
+}
+
+.timeline-section::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-black);
+}
