@@ -22,42 +22,69 @@
     <link rel="stylesheet" href="css/collections.css">
 </head>
 <body>
-    <!-- Header -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top luxury-navbar">
+    <!-- Enhanced Premium Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top luxury-navbar" id="mainNavbar">
         <div class="container">
-            <a class="navbar-brand" href="index.html">
+            <a class="navbar-brand logo-container" href="index.html">
                 <img src="ssjlogo.png" alt="SSJ Jewellers" class="logo">
+                <div class="logo-glow"></div>
             </a>
-            
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
+
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="toggler-line"></span>
+                <span class="toggler-line"></span>
+                <span class="toggler-line"></span>
             </button>
-            
+
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home nav-icon"></i>
+                            <span>Home</span>
+                            <div class="nav-underline"></div>
+                        </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link active" href="collections.html">Collections</a>
+                        <a class="nav-link active" href="collections.html">
+                            <i class="fas fa-gem nav-icon"></i>
+                            <span>Collections</span>
+                            <div class="nav-underline"></div>
+                        </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="about.html">About</a>
+                        <a class="nav-link" href="about.html">
+                            <i class="fas fa-info-circle nav-icon"></i>
+                            <span>About</span>
+                            <div class="nav-underline"></div>
+                        </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="stores.html">Stores</a>
+                        <a class="nav-link" href="stores.html">
+                            <i class="fas fa-map-marker-alt nav-icon"></i>
+                            <span>Stores</span>
+                            <div class="nav-underline"></div>
+                        </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact</a>
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope nav-icon"></i>
+                            <span>Contact</span>
+                            <div class="nav-underline"></div>
+                        </a>
                     </li>
+                   
                     <li class="nav-item">
-                        <a class="nav-link whatsapp-btn" href="https://wa.me/919876543210" target="_blank">
-                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        <a class="nav-link whatsapp-btn pulse-btn" href="https://wa.me/919876543210" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                            <div class="btn-shine"></div>
                         </a>
                     </li>
                 </ul>
             </div>
         </div>
+        <div class="navbar-bg-blur"></div>
     </nav>
 
     <!-- Page Header -->
@@ -306,63 +333,259 @@
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="luxury-footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-4 col-md-6 mb-4">
-                    <div class="footer-section">
-                        <img src="ssjlogo.png" alt="SSJ Jewellers" class="footer-logo mb-3">
-                        <p>Crafting timeless elegance since 1930. Your trusted partner for life's precious moments.</p>
+    <!-- Modern Premium Footer -->
+    <footer class="modern-footer">
+        <!-- Footer Top Section -->
+        <div class="footer-top">
+            <div class="container">
+                <div class="row">
+                    <!-- Brand Section -->
+                    <div class="col-lg-4 col-md-6 mb-5">
+                        <div class="footer-brand">
+                            <div class="brand-logo-container">
+                                <img src="ssjlogo.png" alt="SSJ Jewellers" class="footer-brand-logo">
+                                <div class="logo-glow-effect"></div>
+                            </div>
+                            <h3 class="brand-tagline">Crafting Dreams Since 1930</h3>
+                            <p class="brand-description">
+                                Three generations of excellence in jewelry craftsmanship. Your trusted partner for life's most precious moments.
+                            </p>
+
+                            <!-- Brand Stats -->
+                            <div class="brand-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">75+</span>
+                                    <span class="stat-label">Years</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">50K+</span>
+                                    <span class="stat-label">Customers</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">10+</span>
+                                    <span class="stat-label">Stores</span>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                </div>
-                
-                <div class="col-lg-2 col-md-6 mb-4">
-                    <div class="footer-section">
-                        <h5>Quick Links</h5>
-                        <ul class="footer-links">
-                            <li><a href="index.html">Home</a></li>
-                            <li><a href="collections.html">Collections</a></li>
-                            <li><a href="about.html">About Us</a></li>
-                            <li><a href="stores.html">Stores</a></li>
-                            <li><a href="contact.html">Contact</a></li>
-                        </ul>
+
+                    <!-- Quick Links -->
+                    <div class="col-lg-2 col-md-6 mb-5">
+                        <div class="footer-column">
+                            <h4 class="footer-title">
+                                <i class="fas fa-link"></i>
+                                Quick Links
+                            </h4>
+                            <ul class="footer-menu">
+                                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                                <li><a href="collections.html"><i class="fas fa-gem"></i> Collections</a></li>
+                                <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                                <li><a href="stores.html"><i class="fas fa-map-marker-alt"></i> Stores</a></li>
+                                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                            </ul>
+                        </div>
                     </div>
-                </div>
-                
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="footer-section">
-                        <h5>Collections</h5>
-                        <ul class="footer-links">
-                            <li><a href="#diamond">Diamond Jewellery</a></li>
-                            <li><a href="#gold">Gold Jewellery</a></li>
-                            <li><a href="#silver">Silver Jewellery</a></li>
-                            <li><a href="#bridal">Bridal Collection</a></li>
-                        </ul>
+
+                    <!-- Collections -->
+                    <div class="col-lg-3 col-md-6 mb-5">
+                        <div class="footer-column">
+                            <h4 class="footer-title">
+                                <i class="fas fa-gem"></i>
+                                Our Collections
+                            </h4>
+                            <ul class="footer-menu">
+                                <li><a href="#diamond"><i class="fas fa-diamond"></i> Diamond Jewelry</a></li>
+                                <li><a href="#gold"><i class="fas fa-coins"></i> Gold Jewelry</a></li>
+                                <li><a href="#silver"><i class="fas fa-circle"></i> Silver Jewelry</a></li>
+                                <li><a href="#bridal"><i class="fas fa-heart"></i> Bridal Collection</a></li>
+                                <li><a href="#antique"><i class="fas fa-crown"></i> Antique Jewelry</a></li>
+                                <li><a href="#custom"><i class="fas fa-magic"></i> Custom Design</a></li>
+                            </ul>
+                        </div>
                     </div>
-                </div>
-                
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="footer-section">
-                        <h5>Contact Info</h5>
-                        <div class="contact-info">
-                            <p><i class="fas fa-map-marker-alt"></i> Raipur, Chhattisgarh</p>
-                            <p><i class="fas fa-phone"></i> +91 98765 43210</p>
-                            <p><i class="fas fa-envelope"></i> info@ssjjewellers.com</p>
+
+                    <!-- Contact & Connect -->
+                    <div class="col-lg-3 col-md-6 mb-5">
+                        <div class="footer-column">
+                            <h4 class="footer-title">
+                                <i class="fas fa-phone"></i>
+                                Get In Touch
+                            </h4>
+
+                            <!-- Contact Cards -->
+                            <div class="contact-cards">
+                                <div class="contact-card">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <strong>Visit Us</strong>
+                                        <span>Civil Lines, Raipur, CG</span>
+                                    </div>
+                                </div>
+
+                                <div class="contact-card">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <strong>Call Us</strong>
+                                        <span><a href="tel:+919876543210">+91 98765 43210</a></span>
+                                    </div>
+                                </div>
+
+                                <div class="contact-card whatsapp-card">
+                                    <div class="contact-icon">
+                                        <i class="fab fa-whatsapp"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <strong>WhatsApp</strong>
+                                        <span><a href="https://wa.me/919876543210" target="_blank">Chat Now</a></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Social Media -->
+                            <div class="social-section">
+                                <h5>Follow Our Journey</h5>
+                                <div class="social-links-modern">
+                                    <a href="#" class="social-btn facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                        <span>Facebook</span>
+                                    </a>
+                                    <a href="#" class="social-btn instagram">
+                                        <i class="fab fa-instagram"></i>
+                                        <span>Instagram</span>
+                                    </a>
+                                    <a href="#" class="social-btn youtube">
+                                        <i class="fab fa-youtube"></i>
+                                        <span>YouTube</span>
+                                    </a>
+                                    <a href="#" class="social-btn whatsapp">
+                                        <i class="fab fa-whatsapp"></i>
+                                        <span>WhatsApp</span>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+
+        <!-- Footer Middle - Newsletter & Trust Badges -->
+        <div class="footer-middle">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="newsletter-section">
+                            <div class="newsletter-content">
+                                <h4><i class="fas fa-envelope"></i> Stay Updated</h4>
+                                <p>Get exclusive offers and latest jewelry collections</p>
+                            </div>
+                            <div class="newsletter-form">
+                                <div class="input-group">
+                                    <input type="email" class="form-control" placeholder="Enter your email address">
+                                    <button class="btn btn-newsletter" type="button">
+                                        <i class="fas fa-paper-plane"></i>
+                                        Subscribe
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="trust-badges">
+                            <h5>Trusted & Certified</h5>
+                            <div class="badges-grid">
+                                <div class="trust-badge">
+                                    <i class="fas fa-certificate"></i>
+                                    <span>BIS Certified</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-award"></i>
+                                    <span>GJEPC Member</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>ISO Certified</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-star"></i>
+                                    <span>75+ Years Legacy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="copyright">
+                            <p>&copy; 2024 <strong>Shah Jethalal Jadavji Jewellers</strong>. All rights reserved.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="footer-links-bottom">
+                            <a href="privacy.html">Privacy Policy</a>
+                            <a href="terms.html">Terms & Conditions</a>
+                            <a href="sitemap.html">Sitemap</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="footer-decoration">
+            <div class="decoration-pattern"></div>
+            <div class="floating-gems">
+                <i class="fas fa-gem gem-1"></i>
+                <i class="fas fa-gem gem-2"></i>
+                <i class="fas fa-gem gem-3"></i>
+            </div>
+        </div>
     </footer>
 
-    <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/919876543210?text=Hello! I'm interested in your jewelry collections." 
-       class="floating-whatsapp" 
-       target="_blank" 
-       title="Chat with us on WhatsApp">
-        <i class="fab fa-whatsapp"></i>
-    </a>
+    <!-- Enhanced Floating Action Menu -->
+    <div class="floating-menu" id="floatingMenu">
+        <div class="floating-menu-toggle" onclick="toggleFloatingMenu()">
+            <i class="fas fa-plus"></i>
+            <div class="toggle-ripple"></div>
+        </div>
+
+        <div class="floating-menu-items">
+            <a href="https://wa.me/919876543210?text=Hello! I'm interested in your jewellery collection."
+               class="floating-item whatsapp-item"
+               target="_blank"
+               title="Chat on WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+                <span class="item-label">WhatsApp</span>
+            </a>
+
+            <a href="tel:+919876543210"
+               class="floating-item call-item"
+               title="Call Us">
+                <i class="fas fa-phone"></i>
+                <span class="item-label">Call Now</span>
+            </a>
+
+            
+
+            <a href="collections.html"
+               class="floating-item collections-item"
+               title="View Collections">
+                <i class="fas fa-gem"></i>
+                <span class="item-label">Collections</span>
+            </a>
+        </div>
+    </div>
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>

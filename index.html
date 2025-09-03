@@ -27,80 +27,292 @@
         <div class="preloader-spinner"></div>
     </div>
 
-    <!-- Header -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top luxury-navbar">
+    
+
+    <!-- Enhanced Premium Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top luxury-navbar" id="mainNavbar">
         <div class="container">
-            <a class="navbar-brand" href="#" data-aos="fade-right">
+            <a class="navbar-brand logo-container" href="index.html">
                 <img src="ssjlogo.png" alt="SSJ Jewellers" class="logo">
+                <div class="logo-glow"></div>
             </a>
-            
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
+
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="toggler-line"></span>
+                <span class="toggler-line"></span>
+                <span class="toggler-line"></span>
             </button>
-            
+
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="nav-link" href="#home">Home</a>
+                        <a class="nav-link active" href="index.html">
+                            <i class="fas fa-home nav-icon"></i>
+                            <span>Home</span>
+                            <div class="nav-underline"></div>
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            <i class="fas fa-info-circle nav-icon"></i>
+                            <span>About</span>
+                            <div class="nav-underline"></div>
+                        </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#collections">Collections</a>
+                        <a class="nav-link" href="collections.html">
+                            <i class="fas fa-gem nav-icon"></i>
+                            <span>Collections</span>
+                            <div class="nav-underline"></div>
+                        </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
+                        <a class="nav-link" href="stores.html">
+                            <i class="fas fa-map-marker-alt nav-icon"></i>
+                            <span>Stores</span>
+                            <div class="nav-underline"></div>
+                        </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#stores">Stores</a>
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope nav-icon"></i>
+                            <span>Contact</span>
+                            <div class="nav-underline"></div>
+                        </a>
                     </li>
+                   
                     <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link whatsapp-btn" href="https://wa.me/919876543210" target="_blank">
-                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        <a class="nav-link whatsapp-btn pulse-btn" href="https://wa.me/919876543210" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                            <div class="btn-shine"></div>
                         </a>
                     </li>
                 </ul>
             </div>
         </div>
+        <div class="navbar-bg-blur"></div>
     </nav>
+
+    <!-- Floating Particles Background -->
+    <div class="floating-particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
 
     <!-- Hero Slider -->
     <section id="home" class="hero-slider">
-        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
-            <div class="carousel-indicators">
-                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
-                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
-                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
-                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
-                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"></button>
+        <div class="hero-video-bg">
+            <video autoplay muted loop class="hero-video">
+                <source src="https://player.vimeo.com/external/371433846.sd.mp4?s=236da2f3c0fd273d2c6d9a064f3ae35579b2bbdf&profile_id=139&oauth2_token_id=57447761" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000">
+            <div class="carousel-indicators luxury-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active">
+                    <span class="indicator-text">Premium Collections</span>
+                </button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1">
+                    <span class="indicator-text">75+ Years Legacy</span>
+                </button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2">
+                    <span class="indicator-text">Trusted Excellence</span>
+                </button>
             </div>
             
             <div class="carousel-inner">
-                <!-- Slide 1 - Diamond Collection -->
+                <!-- Slide 1 - Premium Collections -->
                 <div class="carousel-item active">
-                    <div class="hero-slide diamond-slide">
+                    <div class="hero-slide premium-slide" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');">
                         <div class="hero-overlay"></div>
                         <div class="sparkle-particles"></div>
                         <div class="container">
-                            <div class="hero-content stagger-animation">
-                                <div class="hero-badge floating">
-                                    <i class="fas fa-gem diamond-sparkle"></i>
-                                    <span>Premium Collection</span>
+                            <div class="hero-content">
+                                <div class="hero-badge floating pulse-glow">
+                                    <i class="fas fa-crown diamond-sparkle"></i>
+                                    <span>Premium Collections</span>
+                                    <div class="badge-shine"></div>
                                 </div>
-                                <h1 class="hero-title text-reveal">
-                                    Shine Forever with Timeless Diamonds
-                                </h1>
-                                <p class="hero-subtitle text-reveal">
-                                    Discover our exquisite diamond jewellery crafted to perfection.
-                                </p>
+
+                                <div class="hero-text-container">
+                                    <h1 class="hero-title">
+                                        <span class="highlight-text">Discover</span> Our
+                                        <span class="gradient-text">Exquisite Collections</span>
+                                    </h1>
+                                    <p class="hero-subtitle fade-in-up">
+                                        From timeless diamonds to elegant gold, explore our premium jewelry crafted with 75+ years of expertise.
+                                    </p>
+                                </div>
+
+                                <div class="hero-stats">
+                                    <div class="stat-item bounce-in">
+                                        <div class="stat-number" data-count="1000">0</div>
+                                        <div class="stat-label">Unique Designs</div>
+                                    </div>
+                                    <div class="stat-item bounce-in" style="animation-delay: 0.2s;">
+                                        <div class="stat-number" data-count="50000">0</div>
+                                        <div class="stat-label">Happy Customers</div>
+                                    </div>
+                                    <div class="stat-item bounce-in" style="animation-delay: 0.4s;">
+                                        <div class="stat-number" data-count="10">0</div>
+                                        <div class="stat-label">Store Locations</div>
+                                    </div>
+                                </div>
+
                                 <div class="hero-actions">
-                                    <a href="#collections" class="btn btn-luxury sparkle-effect">
-                                        <i class="fas fa-gem"></i> View Diamonds
+                                    <a href="#collections" class="btn btn-luxury-3d sparkle-effect magnetic-hover">
+                                        <span class="btn-text">
+                                            <i class="fas fa-gem"></i> Explore Collections
+                                        </span>
+                                        <div class="btn-bg-animation"></div>
                                     </a>
-                                    <a href="https://wa.me/919876543210?text=I'm interested in diamond collection" class="btn btn-outline-luxury">
-                                        <i class="fab fa-whatsapp"></i> Enquire Now
+                                    <a href="https://wa.me/919876543210?text=I'm interested in your premium jewelry collections" class="btn btn-glass-effect">
+                                        <i class="fab fa-whatsapp pulse-icon"></i>
+                                        <span>Chat Now</span>
+                                        <div class="glass-shine"></div>
                                     </a>
+                                </div>
+
+                                <div class="scroll-indicator">
+                                    <div class="scroll-text">Scroll to Explore</div>
+                                    <div class="scroll-arrow bounce-arrow">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 - 75+ Years Legacy -->
+                <div class="carousel-item">
+                    <div class="hero-slide legacy-slide" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1544376664-80b17f09d399?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');">
+                        <div class="hero-overlay"></div>
+                        <div class="sparkle-particles"></div>
+                        <div class="container">
+                            <div class="hero-content">
+                                <div class="hero-badge floating pulse-glow">
+                                    <i class="fas fa-history diamond-sparkle"></i>
+                                    <span>Since 1930</span>
+                                    <div class="badge-shine"></div>
+                                </div>
+
+                                <div class="hero-text-container">
+                                    <h1 class="hero-title">
+                                        <span class="highlight-text">75+ Years</span> of
+                                        <span class="gradient-text">Trusted Excellence</span>
+                                    </h1>
+                                    <p class="hero-subtitle fade-in-up">
+                                        Three generations of craftsmanship, quality, and trust. Serving families across Chhattisgarh since 1930.
+                                    </p>
+                                </div>
+
+                                <div class="hero-stats">
+                                    <div class="stat-item bounce-in">
+                                        <div class="stat-number" data-count="75">0</div>
+                                        <div class="stat-label">Years Legacy</div>
+                                    </div>
+                                    <div class="stat-item bounce-in" style="animation-delay: 0.2s;">
+                                        <div class="stat-number" data-count="3">0</div>
+                                        <div class="stat-label">Generations</div>
+                                    </div>
+                                    <div class="stat-item bounce-in" style="animation-delay: 0.4s;">
+                                        <div class="stat-number" data-count="100">0</div>
+                                        <div class="stat-label">% Authentic</div>
+                                    </div>
+                                </div>
+
+                                <div class="hero-actions">
+                                    <a href="#legacy" class="btn btn-luxury-3d sparkle-effect magnetic-hover">
+                                        <span class="btn-text">
+                                            <i class="fas fa-crown"></i> Our Legacy
+                                        </span>
+                                        <div class="btn-bg-animation"></div>
+                                    </a>
+                                    <a href="about.html" class="btn btn-glass-effect">
+                                        <i class="fas fa-info-circle"></i>
+                                        <span>Learn More</span>
+                                        <div class="glass-shine"></div>
+                                    </a>
+                                </div>
+
+                                <div class="scroll-indicator">
+                                    <div class="scroll-text">Discover Our Story</div>
+                                    <div class="scroll-arrow bounce-arrow">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 - Trusted Excellence -->
+                <div class="carousel-item">
+                    <div class="hero-slide trust-slide" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');">
+                        <div class="hero-overlay"></div>
+                        <div class="sparkle-particles"></div>
+                        <div class="container">
+                            <div class="hero-content">
+                                <div class="hero-badge floating pulse-glow">
+                                    <i class="fas fa-certificate diamond-sparkle"></i>
+                                    <span>Certified Quality</span>
+                                    <div class="badge-shine"></div>
+                                </div>
+
+                                <div class="hero-text-container">
+                                    <h1 class="hero-title">
+                                        <span class="highlight-text">Trusted</span> by
+                                        <span class="gradient-text">Thousands</span>
+                                    </h1>
+                                    <p class="hero-subtitle fade-in-up">
+                                        BIS certified, GJEPC member, and ISO certified. Your trust is our greatest achievement.
+                                    </p>
+                                </div>
+
+                                <div class="hero-stats">
+                                    <div class="stat-item bounce-in">
+                                        <div class="stat-number" data-count="50000">0</div>
+                                        <div class="stat-label">Happy Families</div>
+                                    </div>
+                                    <div class="stat-item bounce-in" style="animation-delay: 0.2s;">
+                                        <div class="stat-number" data-count="99">0</div>
+                                        <div class="stat-label">% Satisfaction</div>
+                                    </div>
+                                    <div class="stat-item bounce-in" style="animation-delay: 0.4s;">
+                                        <div class="stat-number" data-count="24">0</div>
+                                        <div class="stat-label">Hour Support</div>
+                                    </div>
+                                </div>
+
+                                <div class="hero-actions">
+                                    <a href="stores.html" class="btn btn-luxury-3d sparkle-effect magnetic-hover">
+                                        <span class="btn-text">
+                                            <i class="fas fa-map-marker-alt"></i> Visit Stores
+                                        </span>
+                                        <div class="btn-bg-animation"></div>
+                                    </a>
+                                    <a href="#contact" class="btn btn-glass-effect">
+                                        <i class="fas fa-envelope"></i>
+                                        <span>Contact Us</span>
+                                        <div class="glass-shine"></div>
+                                    </a>
+                                </div>
+
+                                <div class="scroll-indicator">
+                                    <div class="scroll-text">Get In Touch</div>
+                                    <div class="scroll-arrow bounce-arrow">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -197,19 +409,168 @@
         </div>
     </section>
 
+    <!-- About Us Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-header">
+                        <span class="section-badge" data-aos="fade-up">About SSJ Jewellers</span>
+                        <h2 class="section-title" data-aos="fade-up" data-aos-delay="200">
+                            Crafting <span class="highlight-text">Excellence</span> Since 1930
+                        </h2>
+                        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="400">
+                            Three generations of trust, quality, and timeless elegance
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="about-content">
+                        <div class="about-stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 class="counter-number" data-target="75">0</h3>
+                                    <p class="stat-label">Years of Excellence</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 class="counter-number" data-target="50000">0</h3>
+                                    <p class="stat-label">Happy Customers</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-store"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 class="counter-number" data-target="10">0</h3>
+                                    <p class="stat-label">Store Locations</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 class="counter-number" data-target="3">0</h3>
+                                    <p class="stat-label">Generations</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-text">
+                            <p class="lead">
+                                Shah Jethalal Jadavji Jewellers stands as a testament to three generations of unwavering commitment to excellence, craftsmanship, and trust.
+                            </p>
+                            <p>
+                                From our humble beginnings in 1930 in Raipur to becoming one of Chhattisgarh's most respected jewelry destinations, we have remained true to our core values of quality, authenticity, and customer satisfaction.
+                            </p>
+                            <div class="about-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-certificate"></i>
+                                    <span>GJEPC Certified</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>100% Authentic</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-handshake"></i>
+                                    <span>Trusted Quality</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="about-visual">
+                        <div class="image-stack">
+                            <div class="image-card main-image">
+                                <img src="images/ssj.jpg" alt="SSJ Jewellers Logo" style="height:100%" class="img-fluid">
+                                <div class="image-overlay">
+                                    <div class="overlay-content">
+                                        <h4>Our Brand</h4>
+                                        <p>75+ Years of Trust</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="image-card floating-image">
+                                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Premium Jewelry" class="img-fluid">
+                                <div class="image-badge">
+                                    <i class="fas fa-gem"></i>
+                                    <span>Premium Quality</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Collections Section -->
     <section id="collections" class="collections-section py-5">
         <div class="container">
             <div class="row">
                 <div class="col-12 text-center mb-5">
-                    <h2 class="section-title" data-aos="fade-up">Our Premium Collections</h2>
-                    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">
-                        Discover timeless elegance in every piece
-                    </p>
+                    <div class="section-header">
+                        <span class="section-badge" data-aos="fade-up">Premium Collections</span>
+                        <h2 class="section-title morphing-text" data-aos="fade-up" data-aos-delay="200">
+                            Discover <span class="rotating-words">
+                                <span class="word active">Timeless</span>
+                                <span class="word">Elegant</span>
+                                <span class="word">Exquisite</span>
+                                <span class="word">Luxury</span>
+                            </span> Jewelry
+                        </h2>
+                        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="400">
+                            Each piece tells a story of craftsmanship and elegance
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Filter Tabs -->
+            <div class="row mb-5">
+                <div class="col-12">
+                    <div class="collection-filters" data-aos="fade-up" data-aos-delay="600">
+                        <button class="filter-tab active" data-filter="all">
+                            <i class="fas fa-gem"></i>
+                            <span>All Collections</span>
+                            <div class="tab-glow"></div>
+                        </button>
+                        <button class="filter-tab" data-filter="diamond">
+                            <i class="fas fa-diamond"></i>
+                            <span>Diamonds</span>
+                            <div class="tab-glow"></div>
+                        </button>
+                        <button class="filter-tab" data-filter="gold">
+                            <i class="fas fa-coins"></i>
+                            <span>Gold</span>
+                            <div class="tab-glow"></div>
+                        </button>
+                        <button class="filter-tab" data-filter="silver">
+                            <i class="fas fa-circle"></i>
+                            <span>Silver</span>
+                            <div class="tab-glow"></div>
+                        </button>
+                    </div>
                 </div>
             </div>
             
             <div class="row g-4">
+                <!-- Row 1 -->
                 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <div class="collection-card luxury-card sparkle-effect">
                         <div class="collection-badge">
@@ -254,37 +615,508 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="collection-card">
+                    <div class="collection-card luxury-card sparkle-effect">
+                        <div class="collection-badge">
+                            <i class="fas fa-coins"></i>
+                            <span>Traditional</span>
+                        </div>
                         <div class="collection-image">
-                            <img src="images/gold-collection.jpg" alt="Gold Collection" class="img-fluid">
+                            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gold Collection" class="img-fluid zoom-effect">
                             <div class="collection-overlay">
-                                <a href="https://wa.me/919876543210?text=I'm interested in Gold Collection" class="btn btn-luxury">
-                                    Enquire Now
-                                </a>
+                                <div class="overlay-content">
+                                    <h4>Gold Collection</h4>
+                                    <p>Starting from ₹15,000</p>
+                                    <div class="overlay-actions">
+                                        <a href="https://wa.me/919876543210?text=I'm interested in Gold Collection" class="btn btn-luxury">
+                                            <i class="fab fa-whatsapp"></i> Enquire Now
+                                        </a>
+                                        <button class="btn btn-outline-luxury" onclick="viewCollection('gold')">
+                                            <i class="fas fa-eye"></i> View All
+                                        </button>
+                                    </div>
+                                </div>
                             </div>
+                            <div class="sparkle-overlay"></div>
                         </div>
                         <div class="collection-content">
-                            <h3>Gold Collection</h3>
+                            <div class="collection-header">
+                                <h3>Gold Collection</h3>
+                                <div class="collection-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.8)</span>
+                                </div>
+                            </div>
                             <p>Traditional and contemporary gold designs</p>
+                            <div class="collection-features">
+                                <span class="feature-tag"><i class="fas fa-balance-scale"></i> Hallmarked</span>
+                                <span class="feature-tag"><i class="fas fa-crown"></i> Premium</span>
+                            </div>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                    <div class="collection-card">
+                    <div class="collection-card luxury-card sparkle-effect">
+                        <div class="collection-badge">
+                            <i class="fas fa-circle"></i>
+                            <span>Elegant</span>
+                        </div>
                         <div class="collection-image">
-                            <img src="images/silver-collection.jpg" alt="Silver Collection" class="img-fluid">
+                            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Silver Collection" class="img-fluid zoom-effect">
                             <div class="collection-overlay">
-                                <a href="https://wa.me/919876543210?text=I'm interested in Silver Collection" class="btn btn-luxury">
-                                    Enquire Now
+                                <div class="overlay-content">
+                                    <h4>Silver Collection</h4>
+                                    <p>Starting from ₹2,000</p>
+                                    <div class="overlay-actions">
+                                        <a href="https://wa.me/919876543210?text=I'm interested in Silver Collection" class="btn btn-luxury">
+                                            <i class="fab fa-whatsapp"></i> Enquire Now
+                                        </a>
+                                        <button class="btn btn-outline-luxury" onclick="viewCollection('silver')">
+                                            <i class="fas fa-eye"></i> View All
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sparkle-overlay"></div>
+                        </div>
+                        <div class="collection-content">
+                            <div class="collection-header">
+                                <h3>Silver Collection</h3>
+                                <div class="collection-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.7)</span>
+                                </div>
+                            </div>
+                            <p>Modern silver pieces for everyday elegance</p>
+                            <div class="collection-features">
+                                <span class="feature-tag"><i class="fas fa-medal"></i> 925 Sterling</span>
+                                <span class="feature-tag"><i class="fas fa-leaf"></i> Pure</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="collection-card luxury-card sparkle-effect">
+                        <div class="collection-badge">
+                            <i class="fas fa-heart"></i>
+                            <span>Bridal</span>
+                        </div>
+                        <div class="collection-image">
+                            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bridal Collection" class="img-fluid zoom-effect">
+                            <div class="collection-overlay">
+                                <div class="overlay-content">
+                                    <h4>Bridal Collection</h4>
+                                    <p>Starting from ₹50,000</p>
+                                    <div class="overlay-actions">
+                                        <a href="https://wa.me/919876543210?text=I'm interested in Bridal Collection" class="btn btn-luxury">
+                                            <i class="fab fa-whatsapp"></i> Enquire Now
+                                        </a>
+                                        <button class="btn btn-outline-luxury" onclick="viewCollection('bridal')">
+                                            <i class="fas fa-eye"></i> View All
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sparkle-overlay"></div>
+                        </div>
+                        <div class="collection-content">
+                            <div class="collection-header">
+                                <h3>Bridal Collection</h3>
+                                <div class="collection-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(5.0)</span>
+                                </div>
+                            </div>
+                            <p>Exquisite bridal sets for your special day</p>
+                            <div class="collection-features">
+                                <span class="feature-tag"><i class="fas fa-gem"></i> Premium</span>
+                                <span class="feature-tag"><i class="fas fa-heart"></i> Bridal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                    <div class="collection-card luxury-card sparkle-effect">
+                        <div class="collection-badge">
+                            <i class="fas fa-star"></i>
+                            <span>Antique</span>
+                        </div>
+                        <div class="collection-image">
+                            <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Antique Collection" class="img-fluid zoom-effect">
+                            <div class="collection-overlay">
+                                <div class="overlay-content">
+                                    <h4>Antique Collection</h4>
+                                    <p>Starting from ₹20,000</p>
+                                    <div class="overlay-actions">
+                                        <a href="https://wa.me/919876543210?text=I'm interested in Antique Collection" class="btn btn-luxury">
+                                            <i class="fab fa-whatsapp"></i> Enquire Now
+                                        </a>
+                                        <button class="btn btn-outline-luxury" onclick="viewCollection('antique')">
+                                            <i class="fas fa-eye"></i> View All
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sparkle-overlay"></div>
+                        </div>
+                        <div class="collection-content">
+                            <div class="collection-header">
+                                <h3>Antique Collection</h3>
+                                <div class="collection-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.8)</span>
+                                </div>
+                            </div>
+                            <p>Timeless antique designs with heritage charm</p>
+                            <div class="collection-features">
+                                <span class="feature-tag"><i class="fas fa-history"></i> Heritage</span>
+                                <span class="feature-tag"><i class="fas fa-crown"></i> Royal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                    <div class="collection-card luxury-card sparkle-effect">
+                        <div class="collection-badge">
+                            <i class="fas fa-magic"></i>
+                            <span>Custom</span>
+                        </div>
+                        <div class="collection-image">
+                            <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Custom Design" class="img-fluid zoom-effect">
+                            <div class="collection-overlay">
+                                <div class="overlay-content">
+                                    <h4>Custom Design</h4>
+                                    <p>Starting from ₹10,000</p>
+                                    <div class="overlay-actions">
+                                        <a href="https://wa.me/919876543210?text=I'm interested in Custom Design" class="btn btn-luxury">
+                                            <i class="fab fa-whatsapp"></i> Enquire Now
+                                        </a>
+                                        <button class="btn btn-outline-luxury" onclick="viewCollection('custom')">
+                                            <i class="fas fa-eye"></i> View All
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sparkle-overlay"></div>
+                        </div>
+                        <div class="collection-content">
+                            <div class="collection-header">
+                                <h3>Custom Design</h3>
+                                <div class="collection-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.9)</span>
+                                </div>
+                            </div>
+                            <p>Personalized jewelry crafted just for you</p>
+                            <div class="collection-features">
+                                <span class="feature-tag"><i class="fas fa-user"></i> Personal</span>
+                                <span class="feature-tag"><i class="fas fa-magic"></i> Unique</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Enhanced Collections Display - 2 Rows Alternating -->
+            <div class="collections-enhanced mt-5">
+                <!-- First Row - Left to Right -->
+                <div class="row collection-row left-to-right mb-5" data-aos="fade-right">
+                    <div class="col-lg-6 order-1">
+                        <div class="collection-image-container">
+                            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Diamond Collection" class="collection-main-image">
+                            <div class="image-overlay-effect"></div>
+                            <div class="collection-badge-floating">
+                                <i class="fas fa-gem"></i>
+                                <span>Premium Diamonds</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-2">
+                        <div class="collection-content-detailed">
+                            <div class="collection-category">Diamond Collection</div>
+                            <h3 class="collection-title">Exquisite Diamond Jewelry</h3>
+                            <p class="collection-description">
+                                Discover our stunning diamond collection featuring brilliant cuts, elegant settings, and timeless designs. Each piece is carefully crafted to capture and reflect light beautifully.
+                            </p>
+                            <div class="collection-features-list">
+                                <div class="feature-item">
+                                    <i class="fas fa-certificate"></i>
+                                    <span>GIA Certified Diamonds</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>Premium Quality</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Lifetime Warranty</span>
+                                </div>
+                            </div>
+                            <div class="collection-stats">
+                                <div class="stat">
+                                    <span class="stat-number">500+</span>
+                                    <span class="stat-label">Designs</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">₹25K+</span>
+                                    <span class="stat-label">Starting Price</span>
+                                </div>
+                            </div>
+                            <div class="collection-actions">
+                                <a href="collections.html#diamond" class="btn btn-luxury-3d">
+                                    <i class="fas fa-eye"></i> View Collection
+                                </a>
+                                <a href="https://wa.me/919876543210?text=I'm interested in Diamond Collection" class="btn btn-outline-luxury">
+                                    <i class="fab fa-whatsapp"></i> Enquire Now
                                 </a>
                             </div>
                         </div>
-                        <div class="collection-content">
-                            <h3>Silver Collection</h3>
-                            <p>Modern silver pieces for everyday elegance</p>
+                    </div>
+                </div>
+
+                <!-- Second Row - Right to Left -->
+                <div class="row collection-row right-to-left" data-aos="fade-left">
+                    <div class="col-lg-6 order-2 order-lg-1">
+                        <div class="collection-content-detailed">
+                            <div class="collection-category">Gold Collection</div>
+                            <h3 class="collection-title">Traditional & Contemporary Gold</h3>
+                            <p class="collection-description">
+                                Explore our extensive gold jewelry collection featuring traditional Indian designs and contemporary styles. From intricate necklaces to elegant earrings, crafted in 22K and 18K gold.
+                            </p>
+                            <div class="collection-features-list">
+                                <div class="feature-item">
+                                    <i class="fas fa-balance-scale"></i>
+                                    <span>Hallmarked Gold</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-crown"></i>
+                                    <span>Traditional Craftsmanship</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-exchange-alt"></i>
+                                    <span>Exchange Available</span>
+                                </div>
+                            </div>
+                            <div class="collection-stats">
+                                <div class="stat">
+                                    <span class="stat-number">1000+</span>
+                                    <span class="stat-label">Designs</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">₹15K+</span>
+                                    <span class="stat-label">Starting Price</span>
+                                </div>
+                            </div>
+                            <div class="collection-actions">
+                                <a href="collections.html#gold" class="btn btn-luxury-3d">
+                                    <i class="fas fa-eye"></i> View Collection
+                                </a>
+                                <a href="https://wa.me/919876543210?text=I'm interested in Gold Collection" class="btn btn-outline-luxury">
+                                    <i class="fab fa-whatsapp"></i> Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-1 order-lg-2">
+                        <div class="collection-image-container">
+                            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gold Collection" class="collection-main-image">
+                            <div class="image-overlay-effect"></div>
+                            <div class="collection-badge-floating">
+                                <i class="fas fa-coins"></i>
+                                <span>Traditional Gold</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Third Row - Left to Right (Silver Collection) -->
+            <div class="row collection-row left-to-right mb-5" data-aos="fade-right">
+                <div class="col-lg-6 order-1">
+                    <div class="collection-image-container">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Silver Collection" class="collection-main-image">
+                        <div class="image-overlay-effect"></div>
+                        <div class="collection-badge-floating">
+                            <i class="fas fa-circle"></i>
+                            <span>Elegant Silver</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-2">
+                    <div class="collection-content-detailed">
+                        <div class="collection-category">Silver Collection</div>
+                        <h3 class="collection-title">Elegant Silver Jewelry</h3>
+                        <p class="collection-description">
+                            Discover our beautiful silver jewelry collection featuring contemporary designs and traditional motifs. Perfect for daily wear and special occasions, crafted in pure 925 sterling silver.
+                        </p>
+                        <div class="collection-features-list">
+                            <div class="feature-item">
+                                <i class="fas fa-medal"></i>
+                                <span>925 Sterling Silver</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-leaf"></i>
+                                <span>Oxidation Resistant</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-heart"></i>
+                                <span>Hypoallergenic</span>
+                            </div>
+                        </div>
+                        <div class="collection-stats">
+                            <div class="stat">
+                                <span class="stat-number">300+</span>
+                                <span class="stat-label">Designs</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">₹2K+</span>
+                                <span class="stat-label">Starting Price</span>
+                            </div>
+                        </div>
+                        <div class="collection-actions">
+                            <a href="collections.html#silver" class="btn btn-luxury-3d">
+                                <i class="fas fa-eye"></i> View Collection
+                            </a>
+                            <a href="https://wa.me/919876543210?text=I'm interested in Silver Collection" class="btn btn-outline-luxury">
+                                <i class="fab fa-whatsapp"></i> Enquire Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section py-5 d-none">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-header">
+                        <span class="section-badge" data-aos="fade-up">About SSJ Jewellers</span>
+                        <h2 class="section-title" data-aos="fade-up" data-aos-delay="200">
+                            Crafting <span class="highlight-text">Excellence</span> Since 1930
+                        </h2>
+                        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="400">
+                            Three generations of trust, quality, and timeless elegance
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="about-content">
+                        <div class="about-stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 class="stat-number" data-count="75">0</h3>
+                                    <p class="stat-label">Years of Excellence</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 class="stat-number" data-count="50000">0</h3>
+                                    <p class="stat-label">Happy Customers</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-store"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 class="stat-number" data-count="10">0</h3>
+                                    <p class="stat-label">Store Locations</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 class="stat-number" data-count="3">0</h3>
+                                    <p class="stat-label">Generations</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-text">
+                            <p class="lead">
+                                Shah Jethalal Jadavji Jewellers stands as a testament to three generations of unwavering commitment to excellence, craftsmanship, and trust.
+                            </p>
+                            <p>
+                                From our humble beginnings in 1930 in Raipur to becoming one of Chhattisgarh's most respected jewelry destinations, we have remained true to our core values of quality, authenticity, and customer satisfaction.
+                            </p>
+                            <div class="about-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-certificate"></i>
+                                    <span>GJEPC Certified</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>100% Authentic</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-handshake"></i>
+                                    <span>Trusted Quality</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="about-visual">
+                        <div class="image-stack">
+                            <div class="image-card main-image">
+                                <img src="https://images.unsplash.com/photo-1544376664-80b17f09d399?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Our Heritage" class="img-fluid">
+                                <div class="image-overlay">
+                                    <div class="overlay-content">
+                                        <h4>Our Heritage</h4>
+                                        <p>75+ Years of Excellence</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="image-card floating-image">
+                                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Craftsmanship" class="img-fluid">
+                                <div class="image-badge">
+                                    <i class="fas fa-gem"></i>
+                                    <span>Premium Quality</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -292,22 +1124,303 @@
         </div>
     </section>
 
-    <!-- Heritage Section -->
-    <section class="heritage-section py-5">
+    <!-- Customer Testimonials -->
+    <section class="testimonials-section py-5 d-none">
         <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6" data-aos="fade-right">
-                    <div class="heritage-content">
-                        <h2 class="section-title">Our Legacy</h2>
-                        <p class="heritage-text">
-                            Since 1930, Shah Jethalal Jadavji Jewellers has been crafting timeless pieces that celebrate life's precious moments. From our humble beginnings in Raipur to becoming Chhattisgarh's most trusted jewellery destination, our journey spans over 75 years of excellence.
-                        </p>
-                        <a href="about.html" class="btn btn-outline-luxury">Read Our Story</a>
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title" data-aos="fade-up">What Our Customers Say</h2>
+                    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">
+                        Trusted by thousands of happy customers across Chhattisgarh
+                    </p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12" data-aos="fade-up">
+                    <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="row justify-content-center">
+                                    <div class="col-lg-8">
+                                        <div class="testimonial-card">
+                                            <div class="testimonial-stars">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </div>
+                                            <blockquote>
+                                                "Absolutely stunning jewelry! I bought my wedding set from SJJ and couldn't be happier. The quality is exceptional and the service was outstanding. Highly recommended!"
+                                            </blockquote>
+                                            <div class="testimonial-author">
+                                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Customer" class="author-image">
+                                                <div class="author-info">
+                                                    <h5>Priya Sharma</h5>
+                                                    <p>Bride, Raipur</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="row justify-content-center">
+                                    <div class="col-lg-8">
+                                        <div class="testimonial-card">
+                                            <div class="testimonial-stars">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </div>
+                                            <blockquote>
+                                                "Three generations of our family have been buying from SJJ. The trust and quality they maintain is unmatched. Every piece tells a story of craftsmanship."
+                                            </blockquote>
+                                            <div class="testimonial-author">
+                                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Customer" class="author-image">
+                                                <div class="author-info">
+                                                    <h5>Rajesh Patel</h5>
+                                                    <p>Businessman, Bilaspur</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="row justify-content-center">
+                                    <div class="col-lg-8">
+                                        <div class="testimonial-card">
+                                            <div class="testimonial-stars">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </div>
+                                            <blockquote>
+                                                "The custom design service is amazing! They created exactly what I envisioned for my anniversary gift. Professional, reliable, and beautiful work."
+                                            </blockquote>
+                                            <div class="testimonial-author">
+                                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Customer" class="author-image">
+                                                <div class="author-info">
+                                                    <h5>Meera Gupta</h5>
+                                                    <p>Teacher, Durg</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
                     </div>
                 </div>
-                <div class="col-lg-6" data-aos="fade-left">
-                    <div class="heritage-image">
-                        <img src="images/heritage.jpg" alt="Our Heritage" class="img-fluid rounded">
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Legacy Section -->
+    <section id="legacy" class="legacy-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-header">
+                        <span class="section-badge" data-aos="fade-up">Our Legacy</span>
+                        <h2 class="section-title" data-aos="fade-up" data-aos-delay="200">
+                            A Journey Through <span class="highlight-text">Time</span>
+                        </h2>
+                        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="400">
+                            Discover the milestones that shaped our 75+ year legacy
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Timeline -->
+            <div class="timeline-container" data-aos="fade-up" data-aos-delay="600">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item" data-year="1930">
+                    <div class="timeline-marker">
+                        <div class="marker-inner">
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <div class="card-header">
+                                <h3>The Beginning</h3>
+                                <span class="year-badge">1930</span>
+                            </div>
+                            <div class="card-body">
+                                <p>Shri Jethalal Shah founded the first jewelry shop in Raipur, Chhattisgarh, with a vision to provide authentic and beautiful jewelry to the local community.</p>
+                                <div class="card-features">
+                                    <span class="feature-tag">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        Raipur Founded
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="1979">
+                    <div class="timeline-marker">
+                        <div class="marker-inner">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <div class="card-header">
+                                <h3>Expansion Era</h3>
+                                <span class="year-badge">1979</span>
+                            </div>
+                            <div class="card-body">
+                                <p>Under the leadership of Shri Jawaharlal Bhai, the business expanded significantly across Chhattisgarh's major cities.</p>
+                                <div class="card-features">
+                                    <span class="feature-tag">
+                                        <i class="fas fa-store"></i>
+                                        Multiple Stores
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="2003">
+                    <div class="timeline-marker">
+                        <div class="marker-inner">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <div class="card-header">
+                                <h3>Modern Leadership</h3>
+                                <span class="year-badge">2003</span>
+                            </div>
+                            <div class="card-body">
+                                <p>Mr. Nilesh Shah took over the business leadership, bringing fresh perspectives and modern business practices with GJEPC registration.</p>
+                                <div class="card-features">
+                                    <span class="feature-tag">
+                                        <i class="fas fa-award"></i>
+                                        GJEPC Certified
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="2024">
+                    <div class="timeline-marker">
+                        <div class="marker-inner">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <div class="card-header">
+                                <h3>Present Day Excellence</h3>
+                                <span class="year-badge">2024</span>
+                            </div>
+                            <div class="card-body">
+                                <p>Today, SJJ Jewellers operates 10+ stores across Chhattisgarh and Mumbai, serving thousands of satisfied customers with premium jewelry collections.</p>
+                                <div class="card-features">
+                                    <span class="feature-tag">
+                                        <i class="fas fa-gem"></i>
+                                        Premium Collections
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Legacy Stats -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="legacy-stats" data-aos="fade-up">
+                        <div class="stat-circle">
+                            <div class="circle-progress" data-percentage="75">
+                                <div class="circle-inner">
+                                    <span class="stat-number">75+</span>
+                                    <span class="stat-label">Years</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stat-circle">
+                            <div class="circle-progress" data-percentage="90">
+                                <div class="circle-inner">
+                                    <span class="stat-number">50K+</span>
+                                    <span class="stat-label">Customers</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stat-circle">
+                            <div class="circle-progress" data-percentage="100">
+                                <div class="circle-inner">
+                                    <span class="stat-number">10+</span>
+                                    <span class="stat-label">Stores</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="stat-circle">
+                            <div class="circle-progress" data-percentage="85">
+                                <div class="circle-inner">
+                                    <span class="stat-number">3</span>
+                                    <span class="stat-label">Generations</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges Section -->
+    <section class="trust-badges-section py-4 d-none">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="trust-badges-slider">
+                        <div class="trust-badge" data-aos="fade-up" data-aos-delay="100">
+                            <img src="https://via.placeholder.com/120x60/faa701/000000?text=BIS" alt="BIS Certified" class="badge-image">
+                            <span>BIS Certified</span>
+                        </div>
+                        <div class="trust-badge" data-aos="fade-up" data-aos-delay="200">
+                            <img src="https://via.placeholder.com/120x60/faa701/000000?text=GJEPC" alt="GJEPC Member" class="badge-image">
+                            <span>GJEPC Member</span>
+                        </div>
+                        <div class="trust-badge" data-aos="fade-up" data-aos-delay="300">
+                            <img src="https://via.placeholder.com/120x60/faa701/000000?text=ISO" alt="ISO Certified" class="badge-image">
+                            <span>ISO Certified</span>
+                        </div>
+                        <div class="trust-badge" data-aos="fade-up" data-aos-delay="400">
+                            <img src="https://via.placeholder.com/120x60/faa701/000000?text=75+" alt="75+ Years" class="badge-image">
+                            <span>75+ Years Legacy</span>
+                        </div>
+                        <div class="trust-badge" data-aos="fade-up" data-aos-delay="500">
+                            <img src="https://via.placeholder.com/120x60/faa701/000000?text=50K+" alt="50K+ Customers" class="badge-image">
+                            <span>50K+ Happy Customers</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -328,32 +1441,41 @@
 
             <div class="row g-4">
                 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                    <div class="feature-card text-center">
-                        <div class="feature-icon">
+                    <div class="feature-card text-center luxury-card">
+                        <div class="feature-icon gold-glow">
                             <i class="fas fa-award"></i>
                         </div>
                         <h3>75+ Years Legacy</h3>
                         <p>Three generations of trust and craftsmanship since 1930</p>
+                        <div class="feature-stats">
+                            <span class="stat-highlight">Since 1930</span>
+                        </div>
                     </div>
                 </div>
 
                 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-card text-center">
-                        <div class="feature-icon">
+                    <div class="feature-card text-center luxury-card">
+                        <div class="feature-icon gold-glow">
                             <i class="fas fa-certificate"></i>
                         </div>
                         <h3>Certified Quality</h3>
                         <p>Member of Gems & Jewellery Export Promotion Council</p>
+                        <div class="feature-stats">
+                            <span class="stat-highlight">100% Authentic</span>
+                        </div>
                     </div>
                 </div>
 
                 <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                    <div class="feature-card text-center">
-                        <div class="feature-icon">
+                    <div class="feature-card text-center luxury-card">
+                        <div class="feature-icon gold-glow">
                             <i class="fas fa-store"></i>
                         </div>
                         <h3>10+ Stores</h3>
                         <p>Convenient locations across Chhattisgarh & Mumbai</p>
+                        <div class="feature-stats">
+                            <span class="stat-highlight">Pan India</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -392,86 +1514,348 @@
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="luxury-footer">
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact-section py-5">
         <div class="container">
             <div class="row">
-                <div class="col-lg-4 col-md-6 mb-4">
-                    <div class="footer-section">
-                        <img src="ssjlogo.png" alt="SSJ Jewellers" class="footer-logo mb-3">
-                        <p>Crafting timeless elegance since 1930. Your trusted partner for life's precious moments.</p>
-                        <div class="social-links">
-                            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
-                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
-                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-2 col-md-6 mb-4">
-                    <div class="footer-section">
-                        <h5>Quick Links</h5>
-                        <ul class="footer-links">
-                            <li><a href="#home">Home</a></li>
-                            <li><a href="#collections">Collections</a></li>
-                            <li><a href="about.html">About Us</a></li>
-                            <li><a href="stores.html">Stores</a></li>
-                            <li><a href="contact.html">Contact</a></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="footer-section">
-                        <h5>Collections</h5>
-                        <ul class="footer-links">
-                            <li><a href="collections.html#diamond">Diamond Jewellery</a></li>
-                            <li><a href="collections.html#gold">Gold Jewellery</a></li>
-                            <li><a href="collections.html#silver">Silver Jewellery</a></li>
-                            <li><a href="collections.html#bridal">Bridal Collection</a></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-md-6 mb-4">
-                    <div class="footer-section">
-                        <h5>Contact Info</h5>
-                        <div class="contact-info">
-                            <p><i class="fas fa-map-marker-alt"></i> Raipur, Chhattisgarh</p>
-                            <p><i class="fas fa-phone"></i> +91 98765 43210</p>
-                            <p><i class="fas fa-envelope"></i> info@ssjjewellers.com</p>
-                            <p><i class="fas fa-clock"></i> Mon-Sun: 10:00 AM - 8:00 PM</p>
-                        </div>
+                <div class="col-12 text-center mb-5">
+                    <div class="section-header">
+                        <span class="section-badge" data-aos="fade-up">Get In Touch</span>
+                        <h2 class="section-title" data-aos="fade-up" data-aos-delay="200">
+                            Contact <span class="highlight-text">Us</span>
+                        </h2>
+                        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="400">
+                            We're here to help you find the perfect jewelry
+                        </p>
                     </div>
                 </div>
             </div>
 
-            <hr class="footer-divider">
-
-            <div class="row">
-                <div class="col-12 text-center">
-                    <p class="copyright">
-                        &copy; 2024 Shah Jethalal Jadavji Jewellers. All rights reserved. |
-                        <a href="#" class="footer-link">Privacy Policy</a> |
-                        <a href="#" class="footer-link">Terms & Conditions</a>
-                    </p>
+            <div class="row g-5">
+                <!-- Quick Contact Cards -->
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>Call Us</h4>
+                        <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                        <span class="contact-note">Mon-Sun: 10 AM - 8 PM</span>
+                    </div>
                 </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h4>WhatsApp</h4>
+                        <p><a href="https://wa.me/919876543210" target="_blank">Chat Now</a></p>
+                        <span class="contact-note">Quick responses</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email Us</h4>
+                        <p><a href="mailto:info@ssjjewellers.com">info@ssjjewellers.com</a></p>
+                        <span class="contact-note">24 hour response</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>Visit Store</h4>
+                        <p>Civil Lines, Raipur</p>
+                        <span class="contact-note">10+ Locations</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <a href="contact.html" class="btn btn-luxury-3d sparkle-effect">
+                        <i class="fas fa-envelope"></i>
+                        <span>Get Full Contact Form</span>
+                        <div class="btn-bg-animation"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Premium Footer -->
+    <footer class="modern-footer">
+        <!-- Footer Top Section -->
+        <div class="footer-top">
+            <div class="container">
+                <div class="row">
+                    <!-- Brand Section -->
+                    <div class="col-lg-4 col-md-6 mb-5">
+                        <div class="footer-brand">
+                            <div class="brand-logo-container">
+                                <img src="ssjlogo.png" alt="SSJ Jewellers" class="footer-brand-logo">
+                                <div class="logo-glow-effect"></div>
+                            </div>
+                            <h3 class="brand-tagline">Crafting Dreams Since 1930</h3>
+                            <p class="brand-description">
+                                Three generations of excellence in jewelry craftsmanship. Your trusted partner for life's most precious moments.
+                            </p>
+
+                            <!-- Brand Stats -->
+                            <div class="brand-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">75+</span>
+                                    <span class="stat-label">Years</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">50K+</span>
+                                    <span class="stat-label">Customers</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">10+</span>
+                                    <span class="stat-label">Stores</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-lg-2 col-md-6 mb-5">
+                        <div class="footer-column">
+                            <h4 class="footer-title">
+                                <i class="fas fa-link"></i>
+                                Quick Links
+                            </h4>
+                            <ul class="footer-menu">
+                                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                                <li><a href="collections.html"><i class="fas fa-gem"></i> Collections</a></li>
+                                <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                                <li><a href="stores.html"><i class="fas fa-map-marker-alt"></i> Stores</a></li>
+                                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                                
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Collections -->
+                    <div class="col-lg-3 col-md-6 mb-5">
+                        <div class="footer-column">
+                            <h4 class="footer-title">
+                                <i class="fas fa-gem"></i>
+                                Our Collections
+                            </h4>
+                            <ul class="footer-menu">
+                                <li><a href="collections.html#diamond"><i class="fas fa-diamond"></i> Diamond Jewelry</a></li>
+                                <li><a href="collections.html#gold"><i class="fas fa-coins"></i> Gold Jewelry</a></li>
+                                <li><a href="collections.html#silver"><i class="fas fa-circle"></i> Silver Jewelry</a></li>
+                                <li><a href="collections.html#bridal"><i class="fas fa-heart"></i> Bridal Collection</a></li>
+                                <li><a href="collections.html#antique"><i class="fas fa-crown"></i> Antique Jewelry</a></li>
+                                <li><a href="collections.html#custom"><i class="fas fa-magic"></i> Custom Design</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Contact & Connect -->
+                    <div class="col-lg-3 col-md-6 mb-5">
+                        <div class="footer-column">
+                            <h4 class="footer-title">
+                                <i class="fas fa-phone"></i>
+                                Get In Touch
+                            </h4>
+
+                            <!-- Contact Cards -->
+                            <div class="contact-cards">
+                                <div class="contact-card">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <strong>Visit Us</strong>
+                                        <span>Civil Lines, Raipur, CG</span>
+                                    </div>
+                                </div>
+
+                                <div class="contact-card">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <strong>Call Us</strong>
+                                        <span><a href="tel:+919876543210">+91 98765 43210</a></span>
+                                    </div>
+                                </div>
+
+                                <div class="contact-card whatsapp-card">
+                                    <div class="contact-icon">
+                                        <i class="fab fa-whatsapp"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <strong>WhatsApp</strong>
+                                        <span><a href="https://wa.me/919876543210" target="_blank">Chat Now</a></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Social Media -->
+                            <div class="social-section">
+                                <h5>Follow Our Journey</h5>
+                                <div class="social-links-modern">
+                                    <a href="#" class="social-btn facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                        <span>Facebook</span>
+                                    </a>
+                                    <a href="#" class="social-btn instagram">
+                                        <i class="fab fa-instagram"></i>
+                                        <span>Instagram</span>
+                                    </a>
+                                    <a href="#" class="social-btn youtube">
+                                        <i class="fab fa-youtube"></i>
+                                        <span>YouTube</span>
+                                    </a>
+                                    <a href="#" class="social-btn whatsapp">
+                                        <i class="fab fa-whatsapp"></i>
+                                        <span>WhatsApp</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Middle - Newsletter & Trust Badges -->
+        <div class="footer-middle">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="newsletter-section">
+                            <div class="newsletter-content">
+                                <h4><i class="fas fa-envelope"></i> Stay Updated</h4>
+                                <p>Get exclusive offers and latest jewelry collections</p>
+                            </div>
+                            <div class="newsletter-form">
+                                <div class="input-group">
+                                    <input type="email" class="form-control" placeholder="Enter your email address">
+                                    <button class="btn btn-newsletter" type="button">
+                                        <i class="fas fa-paper-plane"></i>
+                                        Subscribe
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="trust-badges">
+                            <h5>Trusted & Certified</h5>
+                            <div class="badges-grid">
+                                <div class="trust-badge">
+                                    <i class="fas fa-certificate"></i>
+                                    <span>BIS Certified</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-award"></i>
+                                    <span>GJEPC Member</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>ISO Certified</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-star"></i>
+                                    <span>75+ Years Legacy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="copyright">
+                            <p>&copy; 2024 <strong>Shah Jethalal Jadavji Jewellers</strong>. All rights reserved.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="footer-links-bottom">
+                            <a href="privacy.html">Privacy Policy</a>
+                            <a href="terms.html">Terms & Conditions</a>
+                            <a href="sitemap.html">Sitemap</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="footer-decoration">
+            <div class="decoration-pattern"></div>
+            <div class="floating-gems">
+                <i class="fas fa-gem gem-1"></i>
+                <i class="fas fa-gem gem-2"></i>
+                <i class="fas fa-gem gem-3"></i>
             </div>
         </div>
     </footer>
 
-    <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/919876543210?text=Hello! I'm interested in your jewellery collection."
-       class="floating-whatsapp"
-       target="_blank"
-       title="Chat with us on WhatsApp">
-        <i class="fab fa-whatsapp"></i>
-    </a>
+ 
 
-    <!-- Scroll to Top Button -->
-    <button id="scrollToTop" class="scroll-to-top" title="Go to top">
-        <i class="fas fa-chevron-up"></i>
+    <!-- Enhanced Floating Action Menu -->
+    <div class="floating-menu" id="floatingMenu">
+        <div class="floating-menu-toggle" onclick="toggleFloatingMenu()">
+            <i class="fas fa-plus"></i>
+            <div class="toggle-ripple"></div>
+        </div>
+
+        <div class="floating-menu-items">
+            <a href="https://wa.me/919876543210?text=Hello! I'm interested in your jewellery collection."
+               class="floating-item whatsapp-item"
+               target="_blank"
+               title="Chat on WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+                <span class="item-label">WhatsApp</span>
+            </a>
+
+            <a href="tel:+919876543210"
+               class="floating-item call-item"
+               title="Call Us">
+                <i class="fas fa-phone"></i>
+                <span class="item-label">Call Now</span>
+            </a>
+
+            
+
+            <a href="collections.html"
+               class="floating-item collections-item"
+               title="View Collections">
+                <i class="fas fa-gem"></i>
+                <span class="item-label">Collections</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Progress Indicator -->
+    <div class="scroll-progress">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Enhanced Back to Top -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">
+        <i class="fas fa-rocket"></i>
+        <div class="rocket-trail"></div>
     </button>
 
     <!-- Bootstrap JS -->

@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - SSJ Jewellers | Premium Jewelry Collection</title>
+    <meta name="description" content="Explore our stunning jewelry gallery featuring diamond, gold, silver collections and custom designs. 75+ years of craftsmanship excellence.">
+    <meta name="keywords" content="jewelry gallery, diamond jewelry, gold jewelry, silver jewelry, bridal collection, SSJ Jewellers, Raipur">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Enhanced Premium Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top luxury-navbar" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand logo-container" href="index.html">
+                <img src="ssjlogo.png" alt="SSJ Jewellers" class="logo">
+                <div class="logo-glow"></div>
+            </a>
+            
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="toggler-line"></span>
+                <span class="toggler-line"></span>
+                <span class="toggler-line"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home nav-icon"></i>
+                            <span>Home</span>
+                            <div class="nav-underline"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="collections.html">
+                            <i class="fas fa-gem nav-icon"></i>
+                            <span>Collections</span>
+                            <div class="nav-underline"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            <i class="fas fa-info-circle nav-icon"></i>
+                            <span>About</span>
+                            <div class="nav-underline"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="stores.html">
+                            <i class="fas fa-map-marker-alt nav-icon"></i>
+                            <span>Stores</span>
+                            <div class="nav-underline"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope nav-icon"></i>
+                            <span>Contact</span>
+                            <div class="nav-underline"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="gallery.html">
+                            <i class="fas fa-images nav-icon"></i>
+                            <span>Gallery</span>
+                            <div class="nav-underline"></div>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link whatsapp-btn pulse-btn" href="https://wa.me/919876543210" target="_blank">
+                            <i class="fab fa-whatsapp"></i> 
+                            <span>WhatsApp</span>
+                            <div class="btn-shine"></div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="navbar-bg-blur"></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gallery-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-12 text-center">
+                    <div class="hero-content" data-aos="fade-up">
+                        <div class="hero-badge floating pulse-glow">
+                            <i class="fas fa-images diamond-sparkle"></i>
+                            <span>Premium Gallery</span>
+                            <div class="badge-shine"></div>
+                        </div>
+                        
+                        <h1 class="hero-title">
+                            Our <span class="highlight-text">Jewelry</span> 
+                            <span class="gradient-text">Gallery</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            Discover our exquisite collection of handcrafted jewelry pieces, each telling a story of elegance and timeless beauty.
+                        </p>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">1000+</div>
+                                <div class="stat-label">Unique Designs</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">6</div>
+                                <div class="stat-label">Collections</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">75+</div>
+                                <div class="stat-label">Years Legacy</div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-actions">
+                            <a href="#gallery-grid" class="btn btn-luxury-3d sparkle-effect">
+                                <i class="fas fa-eye"></i> Explore Gallery
+                            </a>
+                            <a href="collections.html" class="btn btn-glass-effect">
+                                <i class="fas fa-gem"></i> View Collections
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sparkle-particles"></div>
+    </section>
+
+    <!-- Gallery Filter Section -->
+    <section class="gallery-filter-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <div class="section-header">
+                        <span class="section-badge" data-aos="fade-up">Filter Gallery</span>
+                        <h2 class="section-title" data-aos="fade-up" data-aos-delay="200">
+                            Browse by <span class="highlight-text">Category</span>
+                        </h2>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-12">
+                    <div class="gallery-filters" data-aos="fade-up" data-aos-delay="400">
+                        <button class="filter-btn active" data-filter="all">
+                            <i class="fas fa-th"></i>
+                            <span>All</span>
+                        </button>
+                        <button class="filter-btn" data-filter="diamond">
+                            <i class="fas fa-gem"></i>
+                            <span>Diamond</span>
+                        </button>
+                        <button class="filter-btn" data-filter="gold">
+                            <i class="fas fa-coins"></i>
+                            <span>Gold</span>
+                        </button>
+                        <button class="filter-btn" data-filter="silver">
+                            <i class="fas fa-circle"></i>
+                            <span>Silver</span>
+                        </button>
+                        <button class="filter-btn" data-filter="bridal">
+                            <i class="fas fa-heart"></i>
+                            <span>Bridal</span>
+                        </button>
+                        <button class="filter-btn" data-filter="antique">
+                            <i class="fas fa-crown"></i>
+                            <span>Antique</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid Section -->
+    <section id="gallery-grid" class="gallery-grid-section py-5">
+        <div class="container">
+            <div class="gallery-masonry" id="galleryContainer">
+                <!-- Gallery items will be loaded here -->
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <button class="btn btn-outline-luxury" id="loadMoreBtn">
+                        <i class="fas fa-plus"></i> Load More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="gallery-cta-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <div class="cta-content" data-aos="fade-up">
+                        <h2>Love What You See?</h2>
+                        <p>Visit our stores or get in touch to explore our complete collection</p>
+                        <div class="cta-actions">
+                            <a href="stores.html" class="btn btn-luxury-3d">
+                                <i class="fas fa-map-marker-alt"></i> Visit Stores
+                            </a>
+                            <a href="https://wa.me/919876543210?text=I'm interested in your jewelry collection" class="btn btn-outline-luxury">
+                                <i class="fab fa-whatsapp"></i> WhatsApp Us
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modern Premium Footer -->
+    <footer class="modern-footer">
+        <!-- Footer Top Section -->
+        <div class="footer-top">
+            <div class="container">
+                <div class="row">
+                    <!-- Brand Section -->
+                    <div class="col-lg-4 col-md-6 mb-5">
+                        <div class="footer-brand">
+                            <div class="brand-logo-container">
+                                <img src="ssjlogo.png" alt="SSJ Jewellers" class="footer-brand-logo">
+                                <div class="logo-glow-effect"></div>
+                            </div>
+                            <h3 class="brand-tagline">Crafting Dreams Since 1930</h3>
+                            <p class="brand-description">
+                                Three generations of excellence in jewelry craftsmanship. Your trusted partner for life's most precious moments.
+                            </p>
+
+                            <!-- Brand Stats -->
+                            <div class="brand-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">75+</span>
+                                    <span class="stat-label">Years</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">50K+</span>
+                                    <span class="stat-label">Customers</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">10+</span>
+                                    <span class="stat-label">Stores</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-lg-2 col-md-6 mb-5">
+                        <div class="footer-column">
+                            <h4 class="footer-title">
+                                <i class="fas fa-link"></i>
+                                Quick Links
+                            </h4>
+                            <ul class="footer-menu">
+                                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                                <li><a href="collections.html"><i class="fas fa-gem"></i> Collections</a></li>
+                                <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                                <li><a href="stores.html"><i class="fas fa-map-marker-alt"></i> Stores</a></li>
+                                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                                <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Collections -->
+                    <div class="col-lg-3 col-md-6 mb-5">
+                        <div class="footer-column">
+                            <h4 class="footer-title">
+                                <i class="fas fa-gem"></i>
+                                Our Collections
+                            </h4>
+                            <ul class="footer-menu">
+                                <li><a href="collections.html#diamond"><i class="fas fa-diamond"></i> Diamond Jewelry</a></li>
+                                <li><a href="collections.html#gold"><i class="fas fa-coins"></i> Gold Jewelry</a></li>
+                                <li><a href="collections.html#silver"><i class="fas fa-circle"></i> Silver Jewelry</a></li>
+                                <li><a href="collections.html#bridal"><i class="fas fa-heart"></i> Bridal Collection</a></li>
+                                <li><a href="collections.html#antique"><i class="fas fa-crown"></i> Antique Jewelry</a></li>
+                                <li><a href="collections.html#custom"><i class="fas fa-magic"></i> Custom Design</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Contact & Connect -->
+                    <div class="col-lg-3 col-md-6 mb-5">
+                        <div class="footer-column">
+                            <h4 class="footer-title">
+                                <i class="fas fa-phone"></i>
+                                Get In Touch
+                            </h4>
+
+                            <!-- Contact Cards -->
+                            <div class="contact-cards">
+                                <div class="contact-card">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <strong>Visit Us</strong>
+                                        <span>Civil Lines, Raipur, CG</span>
+                                    </div>
+                                </div>
+
+                                <div class="contact-card">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <strong>Call Us</strong>
+                                        <span><a href="tel:+919876543210">+91 98765 43210</a></span>
+                                    </div>
+                                </div>
+
+                                <div class="contact-card whatsapp-card">
+                                    <div class="contact-icon">
+                                        <i class="fab fa-whatsapp"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <strong>WhatsApp</strong>
+                                        <span><a href="https://wa.me/919876543210" target="_blank">Chat Now</a></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Social Media -->
+                            <div class="social-section">
+                                <h5>Follow Our Journey</h5>
+                                <div class="social-links-modern">
+                                    <a href="#" class="social-btn facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                        <span>Facebook</span>
+                                    </a>
+                                    <a href="#" class="social-btn instagram">
+                                        <i class="fab fa-instagram"></i>
+                                        <span>Instagram</span>
+                                    </a>
+                                    <a href="#" class="social-btn youtube">
+                                        <i class="fab fa-youtube"></i>
+                                        <span>YouTube</span>
+                                    </a>
+                                    <a href="#" class="social-btn whatsapp">
+                                        <i class="fab fa-whatsapp"></i>
+                                        <span>WhatsApp</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Middle - Newsletter & Trust Badges -->
+        <div class="footer-middle">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="newsletter-section">
+                            <div class="newsletter-content">
+                                <h4><i class="fas fa-envelope"></i> Stay Updated</h4>
+                                <p>Get exclusive offers and latest jewelry collections</p>
+                            </div>
+                            <div class="newsletter-form">
+                                <div class="input-group">
+                                    <input type="email" class="form-control" placeholder="Enter your email address">
+                                    <button class="btn btn-newsletter" type="button">
+                                        <i class="fas fa-paper-plane"></i>
+                                        Subscribe
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="trust-badges">
+                            <h5>Trusted & Certified</h5>
+                            <div class="badges-grid">
+                                <div class="trust-badge">
+                                    <i class="fas fa-certificate"></i>
+                                    <span>BIS Certified</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-award"></i>
+                                    <span>GJEPC Member</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>ISO Certified</span>
+                                </div>
+                                <div class="trust-badge">
+                                    <i class="fas fa-star"></i>
+                                    <span>75+ Years Legacy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="copyright">
+                            <p>&copy; 2024 <strong>Shah Jethalal Jadavji Jewellers</strong>. All rights reserved.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="footer-links-bottom">
+                            <a href="privacy.html">Privacy Policy</a>
+                            <a href="terms.html">Terms & Conditions</a>
+                            <a href="sitemap.html">Sitemap</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="footer-decoration">
+            <div class="decoration-pattern"></div>
+            <div class="floating-gems">
+                <i class="fas fa-gem gem-1"></i>
+                <i class="fas fa-gem gem-2"></i>
+                <i class="fas fa-gem gem-3"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+
+    <script>
+        // Gallery functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize AOS
+            AOS.init({
+                duration: 1000,
+                once: true
+            });
+
+            // Gallery filter functionality
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const galleryContainer = document.getElementById('galleryContainer');
+
+            // Sample gallery data
+            const galleryItems = [
+                { id: 1, category: 'diamond', image: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', title: 'Diamond Necklace', price: '₹2,50,000' },
+                { id: 2, category: 'gold', image: 'https://images.unsplash.com/photo-1611652022419-a9419f74343d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', title: 'Gold Earrings', price: '₹45,000' },
+                { id: 3, category: 'silver', image: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', title: 'Silver Bracelet', price: '₹8,500' },
+                { id: 4, category: 'bridal', image: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', title: 'Bridal Set', price: '₹5,50,000' },
+                { id: 5, category: 'antique', image: 'https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', title: 'Antique Ring', price: '₹75,000' },
+                { id: 6, category: 'diamond', image: 'https://images.unsplash.com/photo-1573408301185-9146fe634ad0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', title: 'Diamond Ring', price: '₹1,25,000' },
+                { id: 7, category: 'gold', image: 'https://images.unsplash.com/photo-1544376664-80b17f09d399?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', title: 'Gold Chain', price: '₹65,000' },
+                { id: 8, category: 'silver', image: 'https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', title: 'Silver Pendant', price: '₹12,500' }
+            ];
+
+            function renderGallery(items) {
+                galleryContainer.innerHTML = '';
+                galleryContainer.className = 'gallery-masonry row g-4';
+
+                items.forEach((item, index) => {
+                    const galleryItem = document.createElement('div');
+                    galleryItem.className = 'col-lg-4 col-md-6 gallery-item';
+                    galleryItem.setAttribute('data-aos', 'fade-up');
+                    galleryItem.setAttribute('data-aos-delay', (index * 100).toString());
+
+                    galleryItem.innerHTML = `
+                        <div class="gallery-card">
+                            <div class="gallery-image">
+                                <img src="${item.image}" alt="${item.title}" loading="lazy" class="img-fluid">
+                                <div class="gallery-overlay">
+                                    <div class="overlay-content">
+                                        <h4>${item.title}</h4>
+                                        <p class="price">${item.price}</p>
+                                        <div class="overlay-actions">
+                                            <button class="btn btn-sm btn-luxury" onclick="viewDetails('${item.title}')">
+                                                <i class="fas fa-eye"></i> View Details
+                                            </button>
+                                            <a href="https://wa.me/919876543210?text=I'm interested in ${item.title} - ${item.price}" class="btn btn-sm btn-outline-luxury">
+                                                <i class="fab fa-whatsapp"></i> Enquire
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="category-badge">${item.category}</div>
+                            </div>
+                        </div>
+                    `;
+                    galleryContainer.appendChild(galleryItem);
+                });
+
+                // Reinitialize AOS for new elements
+                AOS.refresh();
+            }
+
+            // Initial render
+            renderGallery(galleryItems);
+
+            // Filter functionality
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+
+                    const filter = this.dataset.filter;
+                    const filteredItems = filter === 'all' ? galleryItems : galleryItems.filter(item => item.category === filter);
+                    renderGallery(filteredItems);
+                });
+            });
+
+            // Load more functionality
+            document.getElementById('loadMoreBtn').addEventListener('click', function() {
+                // Simulate loading more items
+                const moreItems = [
+                    { id: 9, category: 'bridal', image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', title: 'Bridal Earrings', price: '₹85,000' },
+                    { id: 10, category: 'antique', image: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', title: 'Antique Necklace', price: '₹1,20,000' }
+                ];
+
+                galleryItems.push(...moreItems);
+                renderGallery(galleryItems);
+
+                // Hide load more button after loading
+                this.style.display = 'none';
+            });
+        });
+
+        // View details function
+        function viewDetails(itemName) {
+            alert(`Viewing details for: ${itemName}\n\nThis would open a detailed view or modal in a real implementation.`);
+        }
+    </script>
+</body>
+</html>

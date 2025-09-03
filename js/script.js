@@ -9,6 +9,87 @@ $(document).ready(function() {
         once: true,
         mirror: false
     });
+
+    // Counter Animation Function
+    function animateCounters() {
+        $('.counter-number').each(function() {
+            const $this = $(this);
+            const target = parseInt($this.data('target'));
+            if (target) {
+                $({ counter: 0 }).animate({ counter: target }, {
+                    duration: 2000,
+                    easing: 'swing',
+                    step: function() {
+                        $this.text(Math.floor(this.counter).toLocaleString());
+                    },
+                    complete: function() {
+                        $this.text(target.toLocaleString());
+                    }
+                });
+            }
+        });
+
+        // Animate hero counters
+        $('.stat-number[data-count]').each(function() {
+            const $this = $(this);
+            const target = parseInt($this.data('count'));
+            if (target) {
+                $({ counter: 0 }).animate({ counter: target }, {
+                    duration: 2000,
+                    easing: 'swing',
+                    step: function() {
+                        $this.text(Math.floor(this.counter).toLocaleString());
+                    },
+                    complete: function() {
+                        $this.text(target.toLocaleString());
+                    }
+                });
+            }
+        });
+    }
+
+    // Intersection Observer for counter animation
+    const observerOptions = {
+        threshold: 0.5,
+        rootMargin: '0px 0px -100px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                if (entry.target.classList.contains('about-section')) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            }
+        });
+    }, observerOptions);
+
+    // Observe the about section
+    const aboutSection = document.querySelector('.about-section');
+    if (aboutSection) {
+        observer.observe(aboutSection);
+    }
+
+    // Animate hero counters on page load
+    setTimeout(() => {
+        $('.stat-number[data-count]').each(function() {
+            const $this = $(this);
+            const target = parseInt($this.data('count'));
+            if (target) {
+                $({ counter: 0 }).animate({ counter: target }, {
+                    duration: 2000,
+                    easing: 'swing',
+                    step: function() {
+                        $this.text(Math.floor(this.counter).toLocaleString());
+                    },
+                    complete: function() {
+                        $this.text(target.toLocaleString());
+                    }
+                });
+            }
+        });
+    }, 1000);
     
     // Navbar scroll effect
     $(window).scroll(function() {
@@ -63,24 +144,85 @@ $(document).ready(function() {
     
     // Counter animation for statistics
     function animateCounters() {
-        $('.counter').each(function() {
+        $('.stat-number[data-count]').each(function() {
             var $this = $(this);
-            var countTo = $this.attr('data-count');
-            
-            $({ countNum: $this.text() }).animate({
-                countNum: countTo
-            }, {
-                duration: 2000,
-                easing: 'linear',
-                step: function() {
-                    $this.text(Math.floor(this.countNum));
-                },
-                complete: function() {
-                    $this.text(this.countNum);
-                }
-            });
+            var countTo = parseInt($this.attr('data-count'));
+
+            if (!$this.hasClass('animated')) {
+                $this.addClass('animated');
+
+                $({ countNum: 0 }).animate({
+                    countNum: countTo
+                }, {
+                    duration: 2000,
+                    easing: 'easeInOutExpo',
+                    step: function() {
+                        if (countTo > 1000) {
+                            $this.text(Math.floor(this.countNum).toLocaleString() + '+');
+                        } else {
+                            $this.text(Math.floor(this.countNum) + '+');
+                        }
+                    },
+                    complete: function() {
+                        if (countTo > 1000) {
+                            $this.text(countTo.toLocaleString() + '+');
+                        } else {
+                            $this.text(countTo + '+');
+                        }
+                    }
+                });
+            }
         });
     }
+
+    // Campaign banner functionality
+    function initCampaignBanner() {
+        // Check if campaign was previously closed
+        if (localStorage.getItem('campaignClosed') === 'true') {
+            $('#campaignBanner').hide();
+            $('.luxury-navbar').addClass('no-campaign');
+            return;
+        }
+
+        // Countdown timer
+        updateCountdown();
+        setInterval(updateCountdown, 60000); // Update every minute
+    }
+
+    function updateCountdown() {
+        // Set campaign end date (example: 3 days from now)
+        var endDate = new Date();
+        endDate.setDate(endDate.getDate() + 3);
+
+        var now = new Date();
+        var timeLeft = endDate - now;
+
+        if (timeLeft > 0) {
+            var days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+            var hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            var minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+
+            $('#countdown').text(`Ends in: ${days}d ${hours}h ${minutes}m`);
+        } else {
+            $('#campaignBanner').fadeOut();
+            $('.luxury-navbar').addClass('no-campaign');
+        }
+    }
+
+    // Initialize campaign banner
+    initCampaignBanner();
+
+    // Spin wheel functionality
+    initSpinWheel();
+
+    // Initialize advanced animations
+    initAdvancedAnimations();
+
+    // Initialize rotating words
+    initRotatingWords();
+
+    // Initialize enhanced UI elements
+    initEnhancedUI();
     
     // Trigger counter animation when in viewport
     $(window).scroll(function() {
@@ -323,3 +465,303 @@ const observer = new IntersectionObserver(function(entries) {
 document.querySelectorAll('.fade-in').forEach(el => {
     observer.observe(el);
 });
+
+// Global functions
+function closeCampaign() {
+    $('#campaignBanner').slideUp(300);
+    $('.luxury-navbar').addClass('no-campaign');
+    localStorage.setItem('campaignClosed', 'true');
+}
+
+function viewCollection(category) {
+    window.location.href = `collections.html#${category}`;
+}
+
+// Spin wheel functionality
+function initSpinWheel() {
+    let hasSpun = false;
+
+    $('#spinButton').click(function() {
+        if (hasSpun) return;
+
+        hasSpun = true;
+        $(this).prop('disabled', true).html('<i class="fas fa-spinner fa-spin"></i> Spinning...');
+
+        // Random rotation between 1440 and 2160 degrees (4-6 full rotations)
+        const randomRotation = Math.floor(Math.random() * 720) + 1440;
+
+        // Calculate which section it lands on
+        const normalizedRotation = randomRotation % 360;
+        const sectionIndex = Math.floor(normalizedRotation / 60);
+
+        const prizes = [
+            '5% Off on Your Next Purchase',
+            'Free Silver Coin with Purchase',
+            '10% Off on Gold Jewelry',
+            'Free Ring Cleaning Service',
+            '15% Off on Diamond Collection',
+            'Free Jewelry Consultation'
+        ];
+
+        // Spin the wheel
+        $('#spinWheel').css('transform', `rotate(${randomRotation}deg)`);
+
+        // Show result after animation
+        setTimeout(() => {
+            const prize = prizes[sectionIndex];
+            $('#prizeText').text(`You won: ${prize}!`);
+            $('#spinResult').fadeIn();
+
+            // Update WhatsApp link with prize info
+            const whatsappText = `Hello! I just won "${prize}" from your spin wheel. I'd like to claim this offer.`;
+            $('#spinResult .btn-luxury').attr('href', `https://wa.me/919876543210?text=${encodeURIComponent(whatsappText)}`);
+        }, 3000);
+    });
+
+    // Reset when modal is closed
+    $('#spinWheelModal').on('hidden.bs.modal', function() {
+        setTimeout(() => {
+            hasSpun = false;
+            $('#spinButton').prop('disabled', false).html('<i class="fas fa-sync-alt"></i> Spin Now!');
+            $('#spinResult').hide();
+            $('#spinWheel').css('transform', 'rotate(0deg)');
+        }, 500);
+    });
+}
+
+// Advanced Animations
+function initAdvancedAnimations() {
+    // Magnetic hover effect for buttons
+    $('.magnetic-hover').on('mousemove', function(e) {
+        const rect = this.getBoundingClientRect();
+        const x = e.clientX - rect.left - rect.width / 2;
+        const y = e.clientY - rect.top - rect.height / 2;
+
+        $(this).css('transform', `translate(${x * 0.1}px, ${y * 0.1}px) scale(1.05)`);
+    });
+
+    $('.magnetic-hover').on('mouseleave', function() {
+        $(this).css('transform', 'translate(0px, 0px) scale(1)');
+    });
+
+    // Parallax effect for hero elements
+    $(window).scroll(function() {
+        const scrolled = $(window).scrollTop();
+        const parallaxElements = $('.hero-content');
+        const speed = 0.5;
+
+        parallaxElements.css('transform', `translateY(${scrolled * speed}px)`);
+    });
+
+    // Interactive sparkle effect on hover
+    $('.sparkle-effect').on('mouseenter', function() {
+        createSparkles(this);
+    });
+
+    function createSparkles(element) {
+        for (let i = 0; i < 5; i++) {
+            const sparkle = $('<div class="sparkle-particle">✨</div>');
+            const rect = element.getBoundingClientRect();
+
+            sparkle.css({
+                position: 'absolute',
+                left: Math.random() * rect.width + 'px',
+                top: Math.random() * rect.height + 'px',
+                fontSize: '1rem',
+                pointerEvents: 'none',
+                zIndex: 1000,
+                animation: 'sparkleFloat 1s ease-out forwards'
+            });
+
+            $(element).append(sparkle);
+
+            setTimeout(() => sparkle.remove(), 1000);
+        }
+    }
+
+    // Smooth reveal animations
+    const revealElements = $('.fade-in-up, .bounce-in');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.animationPlayState = 'running';
+            }
+        });
+    }, { threshold: 0.1 });
+
+    revealElements.each(function() {
+        revealObserver.observe(this);
+        this.style.animationPlayState = 'paused';
+    });
+}
+
+// Rotating Words Animation
+function initRotatingWords() {
+    const words = $('.rotating-words .word');
+    let currentIndex = 0;
+
+    function rotateWords() {
+        words.removeClass('active');
+        words.eq(currentIndex).addClass('active');
+        currentIndex = (currentIndex + 1) % words.length;
+    }
+
+    // Start rotation
+    setInterval(rotateWords, 2000);
+}
+
+// Enhanced Filter Functionality
+function initEnhancedFilters() {
+    $('.filter-tab').click(function() {
+        const filter = $(this).data('filter');
+
+        // Update active state
+        $('.filter-tab').removeClass('active');
+        $(this).addClass('active');
+
+        // Animate filter change
+        $('.collection-item').fadeOut(300, function() {
+            if (filter === 'all') {
+                $('.collection-item').fadeIn(300);
+            } else {
+                $(`.collection-item[data-category="${filter}"]`).fadeIn(300);
+            }
+        });
+
+        // Add ripple effect
+        const ripple = $('<div class="ripple-effect"></div>');
+        $(this).append(ripple);
+
+        setTimeout(() => ripple.remove(), 600);
+    });
+}
+
+// Typewriter Effect
+function initTypewriterEffect() {
+    const typewriterElements = $('.typewriter-effect');
+
+    typewriterElements.each(function() {
+        const text = $(this).text();
+        $(this).text('');
+
+        let i = 0;
+        const typeInterval = setInterval(() => {
+            $(this).text(text.slice(0, i));
+            i++;
+
+            if (i > text.length) {
+                clearInterval(typeInterval);
+                // Remove cursor after typing is complete
+                setTimeout(() => {
+                    $(this).css('border-right', 'none');
+                }, 1000);
+            }
+        }, 100);
+    });
+}
+
+// 3D Tilt Effect for Cards
+function init3DTiltEffect() {
+    $('.luxury-card').on('mousemove', function(e) {
+        const rect = this.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+
+        const rotateX = (y - centerY) / 10;
+        const rotateY = (centerX - x) / 10;
+
+        $(this).css('transform', `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateZ(20px)`);
+    });
+
+    $('.luxury-card').on('mouseleave', function() {
+        $(this).css('transform', 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateZ(0px)');
+    });
+}
+
+// Enhanced UI Elements
+function initEnhancedUI() {
+    // Progress bar
+    updateProgressBar();
+    $(window).scroll(updateProgressBar);
+
+    // Back to top button
+    $(window).scroll(function() {
+        if ($(window).scrollTop() > 300) {
+            $('#backToTop').addClass('visible');
+        } else {
+            $('#backToTop').removeClass('visible');
+        }
+    });
+
+    // Smooth scroll for internal links
+    $('a[href^="#"]').click(function(e) {
+        e.preventDefault();
+        const target = $(this.getAttribute('href'));
+        if (target.length) {
+            $('html, body').animate({
+                scrollTop: target.offset().top - 100
+            }, 1000, 'easeInOutExpo');
+        }
+    });
+
+    // Initialize typewriter effect
+    setTimeout(initTypewriterEffect, 1000);
+
+    // Initialize 3D tilt effect
+    init3DTiltEffect();
+
+    // Initialize enhanced filters
+    initEnhancedFilters();
+}
+
+function updateProgressBar() {
+    const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+    const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    const scrolled = (winScroll / height) * 100;
+    document.getElementById('progressBar').style.width = scrolled + '%';
+}
+
+// Floating Menu Functions
+function toggleFloatingMenu() {
+    const menu = document.getElementById('floatingMenu');
+    menu.classList.toggle('active');
+}
+
+function scrollToTop() {
+    $('html, body').animate({
+        scrollTop: 0
+    }, 1000, 'easeInOutExpo');
+}
+
+// Close floating menu when clicking outside
+$(document).click(function(e) {
+    if (!$(e.target).closest('.floating-menu').length) {
+        $('#floatingMenu').removeClass('active');
+    }
+});
+
+// Keyboard shortcuts
+$(document).keydown(function(e) {
+    // ESC to close floating menu
+    if (e.keyCode === 27) {
+        $('#floatingMenu').removeClass('active');
+    }
+
+    // Ctrl + Home to scroll to top
+    if (e.ctrlKey && e.keyCode === 36) {
+        e.preventDefault();
+        scrollToTop();
+    }
+});
+
+// Export functions for global access
+window.closeCampaign = closeCampaign;
+window.viewCollection = viewCollection;
+window.initAdvancedAnimations = initAdvancedAnimations;
+window.initRotatingWords = initRotatingWords;
+window.toggleFloatingMenu = toggleFloatingMenu;
+window.scrollToTop = scrollToTop;
